@@ -65,8 +65,9 @@ h1,h2,h3,p { margin:0 }
   word-spacing:.055em;
   white-space:nowrap;
   color:var(--text);
-  padding-inline:.02em .09em;
-  margin:0 0 16px;
+  /* Keep descenders inside the gradient without moving the next line. */
+  padding:.12em .09em .12em .02em;
+  margin:-.12em 0 calc(18px - .12em);
   transform:skewX(-5deg);
   transform-origin:left center;
 }
@@ -87,7 +88,7 @@ h1,h2,h3,p { margin:0 }
 @media (forced-colors:active),print {
   .wordmark { background:none; color:CanvasText; filter:none }
 }
-.affiliation { margin:18px 0 30px; font-size:16px; color:var(--accent); font-weight:500; letter-spacing:.025em }
+.affiliation { margin:0 0 30px; font-size:16px; color:var(--accent); font-weight:500; letter-spacing:.025em }
 .intro-main > p:not(.affiliation) { color:var(--body); font-size:16px; line-height:1.87; text-wrap:pretty }
 .intro-main > p + p:not(.affiliation) { margin-top:10px }
 .intro-projects a { color:var(--accent); white-space:nowrap }
@@ -149,7 +150,7 @@ h1,h2,h3,p { margin:0 }
  .header-actions { gap:12px; padding-left:15px }
  .intro-links a { font-size:13px }
  .intro-section { padding:49px 0 }
- .wordmark { margin:6px 0 18px }
+ .wordmark { margin-top:calc(6px - .12em) }
  .portrait { width:166px }
  .cv-grid { grid-template-columns:1fr }
 }
@@ -164,7 +165,7 @@ h1,h2,h3,p { margin:0 }
  .intro-section { grid-template-columns:minmax(0,1fr) 32%; align-items:start; min-height:auto }
  .intro-links { gap:8px 14px }
  .intro-links a { border:0; background:none; padding:0; gap:5px }
- .affiliation { font-size:14px; margin:12px 0 20px }
+ .affiliation { font-size:14px; margin-bottom:20px }
  .intro-main > p:not(.affiliation) { font-size:14px; line-height:1.8 }
  .portrait { width:140px }
  .section-block { padding:34px 0 }
@@ -179,8 +180,8 @@ h1,h2,h3,p { margin:0 }
  .silk { height:330px; mask-image:linear-gradient(#000 38%,#0006 63%,transparent 90%) }
  .silk::after { background:radial-gradient(ellipse 48% 26% at 50% 68%,#05070aef,transparent) }
  .intro-main { width:100% }
- .wordmark { font-size:clamp(30px,11.6vw,54px); margin:0 auto 10px; transform-origin:center }
- .affiliation { text-align:center; margin:9px 0 17px; text-wrap:balance }
+ .wordmark { font-size:clamp(30px,11.6vw,54px); margin:-.12em auto calc(10px - .12em); transform-origin:center }
+ .affiliation { text-align:center; margin-bottom:17px; text-wrap:balance }
  .intro-links { margin-top:23px; justify-content:space-between; gap:6px }
  .intro-links a { font-size:clamp(11px,3.45vw,14px); gap:4px }
  .intro-links i,.intro-links svg,.github::before { font-size:15px; width:15px }
