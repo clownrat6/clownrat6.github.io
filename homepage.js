@@ -12,7 +12,6 @@ function research() {
   const stages = [...track.querySelectorAll('.step')];
   const [motion,prev,next] = document.querySelectorAll('.controls button');
   const canvas = track.querySelector('.route-path');
-  const silk = window.createSatin?.(track.querySelector('.route-silk'),true);
   const scenes = createTrajectory(stages);
   const c = canvas.getContext('2d');
   let width, y, gap, visible = false, playing = !reduced.matches;
@@ -25,7 +24,6 @@ function research() {
     canvas.width = width*scale;
     canvas.height = canvas.clientHeight*scale;
     c.setTransform(scale,0,0,scale,0,0);
-    silk?.resize();
     scenes.resize();
     updateArrows();
     draw();
@@ -62,7 +60,6 @@ function research() {
   // A tapered silver thread joins the four stage markers.
   function draw() {
     const light = root.dataset.theme === 'light';
-    silk?.draw(time);
     scenes.draw(time,light);
     const ink = light ? '49,96,151' : '155,205,242';
     c.clearRect(0,0,width,canvas.clientHeight);
@@ -72,10 +69,7 @@ function research() {
       : (time%14)/4;
     const head = gap * (.5+Math.min(progress,narrow ? 3.5 : 3));
     const opacity = narrow ? Math.sin(Math.PI*(time%4)/4) : Math.max(0, Math.min(1,(3.4-progress)*3,progress*5));
-    for (let i=0;i<4;i++) {
-      const lit = hover===i ? 1 : .15+.85*Math.exp(-5*(progress-i)**2);
-      stages[i].style.setProperty('--lit',lit.toFixed(2));
-      if(i===3) break;
+    for (let i=0;i<stages.length-1;i++) {
       const x = (.5+i)*gap;
       const active = hover===i||hover===i+1;
       c.save();

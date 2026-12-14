@@ -210,19 +210,6 @@ h1,h2,h3,p { margin:0 }
 .rail::-webkit-scrollbar {display:none}
 .track {position:relative;min-width:0;--height:239px}
 .track .route-path {position:absolute;inset:0 0 auto;width:100%;height:calc(var(--height) + 54px);pointer-events:none}
-.route-silk {
-  pointer-events:none; position:absolute; top:0; left:0; width:100%; height:calc(var(--height) - 12px);
-  opacity:.62;
-  mask-image:linear-gradient(transparent,#000 26%,#000 72%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);
-  mask-composite:intersect;
-}
-.route-silk:not(.ready) {visibility:hidden}
-.track:has(.route-silk:not(.ready))::before {
-  content:""; position:absolute; inset:0 0 auto; height:var(--height);
-  background:linear-gradient(128deg,transparent 5%,#1e395358 24%,transparent 30%,#2e53714d 65%,transparent 83%);
-  mask-image:linear-gradient(transparent,#000 50%,transparent);
-}
-[data-theme="light"] .route-silk {opacity:.19;filter:invert(1) hue-rotate(180deg)}
 .track ol {display:grid;list-style:none;grid-template-columns:repeat(4,1fr);margin:0;padding:0;position:relative}
 .step {scroll-snap-align:center}
 .step>a,.step>div {display:flex;flex-direction:column;height:100%;align-items:center;text-align:center;padding:0 14px 5px;outline-offset:-3px}
@@ -231,7 +218,6 @@ h1,h2,h3,p { margin:0 }
 [data-theme="light"] .sketch canvas {filter:drop-shadow(0 4px 5px #31476922)}
 .sketch span {position:relative;white-space:nowrap;color:var(--body);font:500 12px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:.04em;align-self:start}
 .sketch span:lang(zh) {letter-spacing:.1em}
-.sketch::before {content:"";position:absolute;width:min(100%,224px);height:165px;background:radial-gradient(ellipse closest-side,#89aecd35,transparent);opacity:var(--lit,.25);transition:opacity .3s}
 .step-id {box-shadow:0 0 10px 5px var(--bg);font:italic 560 11px/24px -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.15em;color:var(--accent);padding:0 12px;text-transform:uppercase;position:relative;background:var(--bg)}
 .step-id::before,.step-id::after {content:"";position:absolute;top:calc(50% - 1.5px);left:0;width:4px;height:4px;transform:rotate(45deg);background:var(--accent);box-shadow:0 0 6px #acd8ff6b}
 .step-id::after {left:auto;right:0}

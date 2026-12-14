@@ -1,5 +1,5 @@
 // WebGL port of the Neso short film’s satin background, without the logo.
-function createSatin(canvas, ribbon = false) {
+function createSatin(canvas) {
   const gl = canvas.getContext('webgl', {
     alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'low-power'
   });
@@ -17,17 +17,11 @@ function createSatin(canvas, ribbon = false) {
     precision highp float;
     varying vec2 uv;
     uniform float time, aspect, pixels;
-    const bool ribbon = ${ribbon};
 
     void main() {
       // Source WebM 44.1s corresponds to 1.0s on the outro clock.
       float t = 1. + time;
       vec2 p = vec2(.5 + (uv.x - .5) * clamp(aspect * .5625, .68, 1.), uv.y);
-      // One shallow fold field extends across the entire research rail.
-      if (ribbon) {
-        p.y = .47 + (uv.y-.5)*.49 + .13*sin(uv.x*5.2-t*.36);
-        p.x = uv.x*1.35;
-      }
       float u = p.x + .63*p.y;
       float v = p.y - .38*p.x;
       float warp = u + .065*sin(p.y*5. + t*.65) + .025*sin(p.x*4. - t*.7);
@@ -97,8 +91,8 @@ function createSatin(canvas, ribbon = false) {
   function resize() {
     const w = canvas.clientWidth, h = canvas.clientHeight;
     if (!w || !h) return;
-    const budget = ribbon ? 520000 : 1600000;
-    const scale = Math.min(devicePixelRatio, ribbon ? 1.5 : 2, Math.sqrt(budget/(w*h)));
+    const budget = 1600000;
+    const scale = Math.min(devicePixelRatio, 2, Math.sqrt(budget/(w*h)));
     const width = Math.round(w*scale), height = Math.round(h*scale);
     if (width !== canvas.width || height !== canvas.height) {
       canvas.width = width;
@@ -131,11 +125,7 @@ function createSatin(canvas, ribbon = false) {
     time = gl.getUniformLocation(program,'time');
     pixels = gl.getUniformLocation(program,'pixels');
     aspect = gl.getUniformLocation(program,'aspect');
-    if (ribbon) {
-      resize();
-      draw();
-      canvas.classList.add('ready');
-    } else sync();
+    sync();
   }
   try {
     setup();
@@ -149,9 +139,6 @@ function createSatin(canvas, ribbon = false) {
     canvas.classList.remove('ready');
   });
   canvas.addEventListener('webglcontextrestored', setup);
-  // Use the research clock so pause, visibility and reduced motion also
-  // control the fabric without an extra requestAnimationFrame loop.
-  if (ribbon) return {resize, draw(t) { elapsed = t*.51; draw(); }};
   new ResizeObserver(sync).observe(canvas.parentElement);
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;

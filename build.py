@@ -67,7 +67,7 @@ def trajectory(zh):
         items.append(f'''<li class="step"><div class="stage-content" tabindex="0"><div class="sketch" aria-hidden="true"><canvas></canvas><span></span></div>
           <span class="step-id">0{i+1} · {verbs[i]}</span><h3>{title}</h3>
           <p>{desc if zh else english}</p><div class="work"><span class="work-label">{label}</span>{links}</div></div></li>''')
-    return f'''<div class="track"><canvas class="route-silk" aria-hidden="true"></canvas><canvas class="route-path" aria-hidden="true"></canvas>
+    return f'''<div class="track"><canvas class="route-path" aria-hidden="true"></canvas>
         <ol>{''.join(items)}</ol></div>'''
 
 
