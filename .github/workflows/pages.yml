@@ -1,0 +1,72 @@
+name: Build and publish homepage
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1 * * *'  # 09:17 Asia/Shanghai
+
+permissions:
+  contents: read
+
+concurrency:
+  group: homepage-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify committed pages offline
+        run: |
+          python3 build.py --offline
+          git diff --exit-code -- index.html en.html
+          python3 -m unittest discover -s tests
+      - name: Restore the last successful counts for this snapshot
+        id: metrics
+        uses: actions/cache/restore@v4
+        with:
+          path: impact.json
+          key: metrics-${{ hashFiles('impact.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            metrics-${{ hashFiles('impact.json') }}-
+      - name: Refresh citations and stars
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 build.py --refresh-metrics
+      - name: Verify and assemble static files
+        run: |
+          python3 -m unittest discover -s tests
+          mkdir public
+          cp -R index.html en.html style.css *.js zesen.png zesen.svg assets images media public/
+      - name: Save refreshed counts
+        uses: actions/cache/save@v4
+        with:
+          path: impact.json
+          key: ${{ steps.metrics.outputs.cache-primary-key }}
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy homepage
+        id: deployment
+        uses: actions/deploy-pages@v4

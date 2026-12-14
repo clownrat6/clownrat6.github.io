@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Zesen Cheng · 我致力于提升多模态基础模型的视频理解（VideoLLaMA 2 / VideoLLaMA 3 / Qwen2.5-VL / Qwen3-VL）、具身理解（RynnBrain 1.1）、编程与 Agent 能力（Qwen3.5）。我的目标是在海量仿真环境中通过强化学习融合这些能力（Neso），让同一个模型适配任意构型的机器人，在任意场景中完成任意任务。" />
+  <title>Zesen Cheng</title>
+  <link rel="icon" href="zesen.png?v=2c54805ad9" type="image/png" sizes="32x32" />
+  <link rel="icon" href="zesen.svg?v=4c1cb277ee" type="image/svg+xml" sizes="any" />
+  <link rel="stylesheet" href="assets/css/academicons.css" />
+  <link rel="stylesheet" href="style.css?v=aec29b46d9" />
+  <script>try{if(localStorage.getItem('folio-orbit-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+  <script defer src="satin.js?v=a5fc0eff4e"></script>
+  <script defer src="trajectory.js?v=49e953b504"></script>
+  <script defer src="homepage.js?v=fc4b9b6617"></script>
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="site-name" href="#about"><svg viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="brand" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#f7faff"/><stop offset=".36" stop-color="#9caaca"/><stop offset=".55" stop-color="#ccf8ff"/><stop offset="1" stop-color="#a7a6cf"/></linearGradient></defs><g fill="url(#brand)"><path d="M6 7H41L15 33H4L25 12H1Z"/><path d="M22 33L40 15L35 32L30 37H2L5 34H21Z"/></g></svg>Zesen Cheng</a>
+    <nav aria-label="Main navigation"><a href="#about">关于</a><a href="#research">研究</a><a href="#projects">项目</a><a href="#publications">论文</a><a href="#cv">经历</a></nav>
+    <div class="header-actions"><a href="en.html" class="language-link"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4" ry="9.4"/><path d="M3 12H21"/></svg>English</a><button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.2 2.2m11.6 11.6L20 20M4 20l2.2-2.2M17.8 6.2 20 4"/></svg></button></div>
+  </div></header>
+  <main id="about" class="main-content">
+    <section class="intro-section">
+      <div class="silk" aria-hidden="true"><canvas></canvas></div>
+      <div class="intro-main"><h1 class="wordmark">Zesen Cheng</h1>
+        <p class="affiliation">北京大学 · 计算机博士研究生</p>
+        <p class="intro-projects">我致力于提升多模态基础模型的视频理解（<a href="#videollama2">VideoLLaMA 2</a> / <a href="#videollama3">VideoLLaMA 3</a> / <a href="#qwen25-vl">Qwen2.5-VL</a> / <a href="#qwen3-vl">Qwen3-VL</a>）、具身理解（<a href="#rynn">RynnBrain 1.1</a>）、编程与 Agent 能力（<a href="#qwen35">Qwen3.5</a>）。我的目标是在海量仿真环境中通过强化学习融合这些能力（<a href="#neso">Neso</a>），让同一个模型适配任意构型的机器人，在任意场景中完成任意任务。</p>
+        <div class="intro-links"><a href="https://scholar.google.com/citations?hl=en&amp;user=Jkkp8JAAAAAJ&amp;view_op=list_works" title="Google Scholar · 2026-12-14" data-scholar="Jkkp8JAAAAAJ">
+          <i class="ai ai-google-scholar" aria-hidden="true"></i><b>19,398</b> Citations</a>
+        <a href="https://github.com/clownrat6" title="GitHub · 2026-12-14" data-repos="DAMO-NLP-SG/VideoLLaMA2 DAMO-NLP-SG/VideoLLaMA3 alibaba-damo-academy/RynnBrain molinx-ai/Neso">
+          <i class="github" aria-hidden="true"></i><b>3,573</b> Stars</a>
+        <a href="mailto:cyanlaser@stu.pku.edu.cn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email</a></div>
+      </div>
+      <div class="portrait"><div class="inlay"></div><img src="images/ice.png" alt="Profile avatar" /></div>
+    </section>
+    <section id="research" class="section-block">
+      <div class="section-head"><h2>研究路线</h2>
+        <div class="controls">
+          <button class="motion" data-play="播放动画" data-pause="暂停动画">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3L17 10L5 17Z"/><path d="M5 3H8.5V17H5ZM12 3H15.5V17H12Z"/></svg>
+          </button>
+          <button class="prev" aria-label="上一阶段">←</button><button class="next" aria-label="下一阶段">→</button>
+        </div>
+      </div>
+      <p class="section-note">从多模态理解到机器人自主决策，再到多场景并行仿真。点击代表项目查看研究成果。</p>
+      <div class="rail" tabindex="0" role="region" aria-label="研究路线"><div class="track"><canvas class="route-silk" aria-hidden="true"></canvas><canvas class="route-path" aria-hidden="true"></canvas>
+        <ol><li class="step"><div class="stage-content" tabindex="0"><div class="sketch" aria-hidden="true"><canvas></canvas><span></span></div>
+          <span class="step-id">01 · Perceive</span><h3>多模态基础模型</h3>
+          <p>融合画面、语音与文本，构建多模态基础模型的通用理解能力，并探索其 Visual Coding 能力。</p><div class="work"><span class="work-label">代表项目</span><span class="work-group"><a href="#qwen25-vl">Qwen2.5-VL</a><a href="#qwen3-vl">Qwen3-VL</a><a href="#qwen35">Qwen3.5</a></span><span class="work-group"><a href="#videollama2">VideoLLaMA 2</a><a href="#videollama3">VideoLLaMA 3</a></span></div></div></li><li class="step"><div class="stage-content" tabindex="0"><div class="sketch" aria-hidden="true"><canvas></canvas><span></span></div>
+          <span class="step-id">02 · Understand</span><h3>具身大脑</h3>
+          <p>基于通用视觉理解能力，构建具身场景下的空间感知、状态识别与可供性（Affordance）推理能力。</p><div class="work"><span class="work-label">代表项目</span><span class="work-group"><a href="#rynn">RynnBrain 1.1</a></span></div></div></li><li class="step"><div class="stage-content" tabindex="0"><div class="sketch" aria-hidden="true"><canvas></canvas><span></span></div>
+          <span class="step-id">03 · Act</span><h3>Robot Use Agent</h3>
+          <p>通过在仿真场景中强化学习，融合多模态基础模型的具身理解与 Coding Agent 能力，实现自主决策与具身操作。</p><div class="work"><span class="work-label">代表项目</span><span class="work-group"><a href="#neso">Neso</a></span></div></div></li><li class="step"><div class="stage-content" tabindex="0"><div class="sketch" aria-hidden="true"><canvas></canvas><span></span></div>
+          <span class="step-id">04 · Scale</span><h3>Embodied Environment Scaling</h3>
+          <p>规模化构建多样化的仿真环境，通过大规模强化学习，探索具身 Agent 的能力扩展与泛化规律。</p><div class="work"><span class="work-label">未来探索</span></div></div></li></ol></div></div>
+      <div class="infra"><span>训练基础设施</span><a href="#infcl">Inf-CL</a></div>
+    </section>
+    <section id="projects" class="section-block"><div class="section-head"><h2>研究项目</h2><div class="index-links"><a href="#qwen">Qwen</a><a href="#videollama2">VideoLLaMA 2</a><a href="#videollama3">VideoLLaMA 3</a><a href="#rynn">RynnBrain</a><a href="#neso">Neso</a><a href="#infcl">Inf-CL</a></div></div><article id="qwen" aria-labelledby="qwen-name">
+      <header class="module-head"><h3 id="qwen-name">Qwen</h3><span>多模态基础模型</span></header>
+      <div class="q-tabs" aria-label="切换模型"><a href="#qwen25-vl" id="tab-qwen25-vl">Qwen2.5-VL<small>视频问答</small></a><a href="#qwen3-vl" id="tab-qwen3-vl">Qwen3-VL<small>长视频与时空问答</small></a><a href="#qwen35" id="tab-qwen35">Qwen3.5<small>Visual Coding</small></a></div>
+      <section class="q-panel" id="qwen25-vl" aria-labelledby="tab-qwen25-vl">
+        <div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:IWHjjKOFINEC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>214</b> 引用</a><a href="https://github.com/QwenLM/Qwen3-VL/stargazers" title="QwenLM/Qwen3-VL · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>20,329</b> Qwen-VL 共享仓库</a></div>
+        <div class="q-pair">
+          <figure><video controls muted playsinline preload="none" poster="media/projects/qwen/box.jpg" src="media/projects/qwen/box.mp4" aria-label="水果包装盒产品视频"></video>
+            <figcaption>原视频 · 点击回答中的时间回看对应片段</figcaption></figure>
+          <div><h4>哪些画面能说明盒盖扣得牢？</h4>
+            <div class="q-chat">
+          <p class="q-prompt">请用表格总结一下视频中的商品特点。</p>
+          <div class="q-reply"><strong>Qwen2.5-VL-7B-Instruct</strong><button type="button" data-seconds="3"><time>00:03</time>捏扣设计，方便扣合</button><button type="button" data-seconds="7"><time>00:07</time>上下盖扣紧，摇晃时不脱落</button><button type="button" data-seconds="16"><time>00:16</time>盒体耐压，画面展示了砖块承重测试</button></div>
+        </div>
+            <small>官方回答节选整理，时间为回看标记。</small>
+          </div>
+        </div>
+        <details class="q-extra"><summary>另一则问答 · 什么时候给牛排调味？</summary>
+          <div><a class="preview" href="media/projects/qwen/steak.jpg" aria-haspopup="dialog" data-detail="官方教程的 64 帧采样图，模型给出的时间范围为 64–72 秒。"><img loading="lazy" src="media/projects/qwen/steak.jpg" alt="牛排烹饪视频采样帧"></a>
+          <div class="q-chat">
+          <p class="q-prompt">视频中给牛排调味的动作发生在什么时候？</p>
+          <div class="q-reply"><strong>Qwen2.5-VL-7B-Instruct</strong><p>第 64 至 72 秒。</p></div>
+        </div></div>
+        </details>
+        <div class="q-links"><a class="out source" href="https://github.com/QwenLM/Qwen3-VL/blob/d08310cb5126244b4585f8f711b3438896ec400d/cookbooks/video_understanding.ipynb" target="_blank" rel="noopener">官方示例</a><a class="out" href="https://github.com/QwenLM/Qwen3-VL/tree/d08310cb5126244b4585f8f711b3438896ec400d" target="_blank" rel="noopener"><i class="resource-icon github" aria-hidden="true"></i>代码</a><a class="out" href="https://arxiv.org/abs/2502.13923" target="_blank" rel="noopener"><i class="resource-icon arxiv" aria-hidden="true"></i>论文</a></div>
+      </section>
+      <section class="q-panel" id="qwen3-vl" aria-labelledby="tab-qwen3-vl">
+        <div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:ldfaerwXgEUC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>14,400</b> 引用</a><a href="https://github.com/QwenLM/Qwen3-VL/stargazers" title="QwenLM/Qwen3-VL · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>20,329</b> Qwen-VL 共享仓库</a></div>
+        <div class="q-pair q-long">
+          <figure>
+            <video controls muted playsinline preload="none" poster="media/projects/qwen/step515.jpg" src="media/projects/qwen/step515.mp4" aria-label="烹饪长视频节选"></video>
+            <div class="strip" role="group" aria-label="选择镜头"><button type="button" data-shot="15" aria-label="准备食材与工具" aria-pressed="false"><img alt="" loading="lazy" src="media/projects/qwen/step15.jpg"><time>00:15</time></button><button type="button" data-shot="112" aria-label="切洋葱，炒制馅料" aria-pressed="false"><img alt="" loading="lazy" src="media/projects/qwen/step112.jpg"><time>01:52</time></button><button type="button" data-shot="515" aria-label="展开面皮，分批包馅" aria-pressed="true"><img alt="" loading="lazy" src="media/projects/qwen/step515.jpg"><time>08:35</time></button><button type="button" data-shot="1010" aria-label="把馅饼炸至金黄" aria-pressed="false"><img alt="" loading="lazy" src="media/projects/qwen/step1010.jpg"><time>16:50</time></button><button type="button" data-shot="1185" aria-label="装盘、展示与品尝" aria-pressed="false"><img alt="" loading="lazy" src="media/projects/qwen/step1185.jpg"><time>19:45</time></button></div>
+            <figcaption><span class="excerpt"><span aria-live="polite" id="q-clip-time">08:35–08:41</span> · 原片节选</span>
+              <button type="button" class="q-toggle q-full" data-src="https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/Qwen3-VL/demo/video/demo_cooking.mp4" data-back="返回节选" data-label="完整烹饪视频">完整视频 20:28</button>
+              <span role="status" hidden>暂时无法加载完整视频，已返回节选。</span></figcaption>
+          </figure>
+          <div><h4>20 分钟的烹饪视频里，哪些镜头属于同一步？</h4>
+            <div class="q-chat">
+          <p class="q-prompt">请按做菜步骤划分视频，标出起止时间。</p>
+          <div class="q-reply"><strong>Qwen3-VL</strong><button type="button" data-clip="15" aria-pressed="false"><time>00:13–00:35</time>准备食材与工具</button><button type="button" data-clip="112" aria-pressed="false"><time>00:36–06:03</time>切洋葱，炒制馅料</button><button type="button" data-clip="515" aria-pressed="true"><time>06:04–14:54</time>展开面皮，分批包馅</button><button type="button" data-clip="1010" aria-pressed="false"><time>14:55–19:21</time>把馅饼炸至金黄</button><button type="button" data-clip="1185" aria-pressed="false"><time>19:22–20:27</time>装盘、展示与品尝</button></div>
+        </div>
+            <small>官方回答节选 · 点击时间段或缩略图回看 6 秒原片</small>
+          </div>
+        </div>
+        <div class="q-pair q-spatial">
+          <figure>
+            <a href="media/projects/qwen/track.jpg" class="preview" aria-haspopup="dialog" data-detail="从左至右、从上至下依次为第 0 至 7 秒。红框来自官方示例。">
+              <img loading="lazy" src="media/projects/qwen/track.jpg" alt="自行车逐帧定位">
+              <span aria-hidden="true">⤢</span>
+            </a>
+            <figcaption><button type="button" class="q-toggle" data-input="原始输入帧，按第 0 至 7 秒排列。" aria-pressed="true" data-on="查看原图" data-off="显示预测框">查看原图</button> · 点击画面查看全部八帧</figcaption>
+          </figure>
+          <div><h4>怎样在每一秒定位同一辆自行车？</h4>
+            <div class="q-chat">
+          <p class="q-prompt">逐帧定位林间小路上驶向黑衣人的自行车，给出时间和边界框。</p>
+          <div class="q-reply"><strong>Qwen3-VL</strong><p>第 0 秒未返回目标框。第 1 至 7 秒的定位结果见红框。</p><div class="q-frames"><button type="button" aria-pressed="false" data-frame="0" data-box="[]">0s</button><button type="button" aria-pressed="false" data-frame="1" data-box="[595, 350, 684, 442]">1s</button><button type="button" aria-pressed="false" data-frame="2" data-box="[575, 371, 631, 533]">2s</button><button type="button" aria-pressed="false" data-frame="3" data-box="[605, 367, 681, 625]">3s</button><button type="button" aria-pressed="true" data-frame="4" data-box="[519, 225, 834, 738]">4s</button><button type="button" aria-pressed="false" data-frame="5" data-box="[452, 267, 816, 746]">5s</button><button type="button" aria-pressed="false" data-frame="6" data-box="[575, 417, 681, 625]">6s</button><button type="button" aria-pressed="false" data-frame="7" data-box="[500, 475, 605, 625]">7s</button></div></div>
+        </div>
+            <output class="q-box" aria-live="polite"></output>
+            <small>官方模型输出 · 坐标按 0–1000 归一化</small>
+            <p class="frame-tip">对比第 4 秒和第 7 秒。随着自行车远离镜头，预测框也随之缩小。</p>
+          </div>
+        </div>
+
+        <div class="q-links">
+          <a class="out source" href="https://docs.qwenlm.ai/research/qwen3-vl/demos/video_spatialgrounding1.json" target="_blank" rel="noopener">时空定位输出</a>
+          <a class="out" href="https://docs.qwenlm.ai/research/qwen3-vl/demos/video_densecap1.json" target="_blank" rel="noopener">长视频原始问答</a>
+          <a class="out" href="https://github.com/QwenLM/Qwen3-VL" target="_blank" rel="noopener"><i class="resource-icon github" aria-hidden="true"></i>代码</a>
+          <a class="out" href="https://arxiv.org/abs/2511.21631" target="_blank" rel="noopener"><i class="resource-icon arxiv" aria-hidden="true"></i>论文</a>
+        </div>
+      </section>
+      <section class="q-panel" id="qwen35" aria-labelledby="tab-qwen35">
+        <div class="impact"><a href="https://github.com/QwenLM/Qwen3.8/stargazers" title="QwenLM/Qwen3.8 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>4,555</b> Qwen3.8 共享仓库</a></div>
+        <h4>从冰淇淋制作视频生成食谱网页</h4>
+        <p class="q-request">用户指令 · 将视频里的制作过程做成 HTML 网页，加入动画，注重页面美感。</p>
+        <div class="q-pair">
+          <figure><video controls muted playsinline preload="none" poster="media/projects/qwen/recipe.jpg" src="media/projects/qwen/recipe.mp4" aria-label="输入视频"></video><figcaption>输入 · 冰淇淋制作视频 &nbsp; 01:58</figcaption></figure>
+          <figure><video controls muted playsinline preload="none" poster="media/projects/qwen/page.jpg" src="media/projects/qwen/page.mp4" aria-label="模型生成的网页录屏"></video><figcaption>输出 · HTML 网页录屏 &nbsp; 00:06</figcaption></figure>
+        </div>
+        <div class="q-links"><a class="out source" href="https://qwen.ai/blog?id=qwen3.5#visual-coding">官方示例</a><a class="out" href="https://github.com/QwenLM/Qwen3.5" target="_blank" rel="noopener"><i class="resource-icon github" aria-hidden="true"></i>代码</a></div>
+      </section>
+    </article>
+    <div class="works solo"><article id="videollama2" class="project-card" aria-labelledby="videollama2-name">
+          <header class="module-head"><h3 id="videollama2-name">VideoLLaMA 2</h3><span>音视频联合理解</span><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:Wp0gIr-vW9MC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>1,198</b> 引用</a><a href="https://github.com/DAMO-NLP-SG/VideoLLaMA2/stargazers" title="DAMO-NLP-SG/VideoLLaMA2 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>1,311</b> GitHub Stars</a></div></header>
+          <div class="study">
+            <figure>
+          <video controls muted playsinline preload="none" aria-label="静音演示 · 视频描述随画面逐步生成"
+                 poster="media/projects/videollama2.jpg" src="media/projects/videollama2.mp4"></video>
+          <figcaption>静音演示 · 视频描述随画面逐步生成</figcaption>
+        </figure>
+            <div class="video-dialogue"><div class="q-chat">
+      <div class="q-prompt">请详细描述这段视频。</div>
+      <div class="q-reply">
+        <strong>VideoLLaMA 2 <small>官方演示 · <button type="button" class="caption-switch" aria-controls="ship-caption" data-alt="查看中文译文">查看英文原文</button></small></strong>
+        <p><span id="ship-caption"><span lang="en" hidden>The video captures a dynamic and whimsical scene of miniature pirate ships navigating through turbulent, frothy waves of coffee. The ships, intricately designed with sails billowing and flags flying, appear to be on an adventurous journey across the foamy sea.<br>The ships are detailed with rigging and masts, adding to the authenticity of the scene. The entire spectacle is a playful and imaginative depiction of maritime adventure, all within the confines of a cup of coffee.</span><span lang="zh">视频里是一幅生动又奇妙的景象。几艘微型海盗船在咖啡掀起的浪涛中穿行，四周泡沫翻涌。这些船做工精巧，船帆鼓起，旗帜飘扬，仿佛正穿越这片满是泡沫的海洋，踏上一场冒险之旅。<br>船上的索具和桅杆也刻画得十分细致，让这一幕显得格外真实。这场海上冒险充满童趣和想象力，而这一切，竟都发生在一杯咖啡里。</span></span></p>
+      </div>
+    </div>
+              <div class="project-links"><a class="out" href="#paper-videollama2"><i class="resource-icon arxiv" aria-hidden="true"></i>论文</a><a class="out" href="https://github.com/DAMO-NLP-SG/VideoLLaMA2"><i class="resource-icon github" aria-hidden="true"></i>代码</a><a class="out" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA2"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Demo</a><a class="out source" href="https://github.com/DAMO-NLP-SG/VideoLLaMA2#readme">素材来源</a></div></div>
+          </div>
+        </article></div>
+    <div class="works solo"><article id="videollama3" class="project-card" aria-labelledby="videollama3-name" data-offset="24" data-start="25.6" data-end="34.6">
+      <header class="module-head"><h3 id="videollama3-name">VideoLLaMA 3</h3><span>视频时序定位</span><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:ZeXyd9-uunAC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>796</b> 引用</a><a href="https://github.com/DAMO-NLP-SG/VideoLLaMA3/stargazers" title="DAMO-NLP-SG/VideoLLaMA3 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>1,194</b> GitHub Stars</a></div></header>
+      <div class="study">
+        <figure>
+          <div class="pour-player">
+            <video controls muted playsinline preload="none" aria-label="倒可乐 · 原片第 24 至 36 秒"
+                   src="media/projects/videollama3.mp4"></video>
+            <span>原片 <time>00:24.0</time></span>
+            <span class="in-range" hidden>模型预测区间内</span>
+          </div>
+          <div class="pour-timeline">
+            <div class="pour-strip">
+              <img loading="lazy" draggable="false" src="media/projects/cola-strip.jpg" alt="">
+              <i aria-hidden="true"></i>
+              <input hidden type="range" min="24" max="36" value="24" step="0.1" aria-label="动作开始时间（秒）">
+              <input hidden type="range" min="24" max="36" value="36" step="0.1" aria-label="动作结束时间（秒）">
+            </div>
+            <div class="pour-band"></div>
+            <div class="pour-scale"><span>24s</span><button type="button" data-jump="25.6">25.6s</button><button type="button" data-jump="34.6">34.6s</button><span>36s</span></div>
+          </div>
+          <figcaption>高亮为模型预测的倒可乐时段，点击时间戳查看对应画面。</figcaption>
+          <div class="pour-result" hidden>
+            <div class="pour-line">
+              <span>你的标注</span><time>24.0 – 36.0 s</time>
+              <button type="button" data-replay="user">回放</button>
+            </div>
+            <div class="pour-note" role="status">
+              <span>拖动蓝色手柄标注</span>
+              <span hidden>与预测重合 <b></b></span>
+              <button type="button" class="reset">重置</button>
+            </div>
+          </div>
+        </figure>
+        <div class="video-dialogue">
+          <div class="q-chat">
+      <div class="q-prompt">男子什么时候把可乐倒进杯子？请给出开始和结束时间。</div>
+      <div class="q-reply">
+        <strong>VideoLLaMA 3 <small>官方示例回答</small></strong>
+        <p>男子从 <button type="button" class="stamp" data-jump="25.6" aria-label="定位到预测起点 25.6 s">25.6 秒</button> 开始往杯中倒可乐，到 <button type="button" class="stamp" data-jump="34.6" aria-label="定位到预测终点 34.6 s">34.6 秒</button> 结束。</p>
+      </div>
+    </div>
+          <div class="pour-actions">
+            <button type="button" data-replay="model"><i aria-hidden="true"></i>播放预测片段</button>
+            <button type="button" class="compare" aria-expanded="false" data-close="收起标注">自己标注对比</button>
+          </div>
+          <div class="project-links"><a class="out" href="#paper-videollama3"><i class="resource-icon arxiv" aria-hidden="true"></i>论文</a><a class="out" href="https://github.com/DAMO-NLP-SG/VideoLLaMA3"><i class="resource-icon github" aria-hidden="true"></i>代码</a><a class="out" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA3"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Demo</a><a class="out source" href="https://github.com/DAMO-NLP-SG/VideoLLaMA3/blob/main/inference/notebooks/04_video_understanding.ipynb">素材来源</a></div>
+        </div>
+      </div>
+    </article></div>
+    <div class="works solo"><article id="rynn" class="project-card" aria-labelledby="rynn-name">
+          <header class="module-head"><h3 id="rynn-name">RynnBrain 1.1</h3><span>具身理解与跨本体 VLA</span><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:M05iB0D1s5AC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>29</b> 引用</a><a href="https://github.com/alibaba-damo-academy/RynnBrain/stargazers" title="alibaba-damo-academy/RynnBrain · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>912</b> GitHub Stars</a></div></header>
+          <div class="study">
+            <figure>
+          <video controls muted playsinline preload="none" loop aria-label="蓝色标记 · 接触点和抓取方向"
+                 poster="media/projects/rynn.jpg" src="media/projects/rynn.mp4"></video>
+          <figcaption>蓝色标记 · 接触点和抓取方向</figcaption>
+        </figure>
+            <div class="study-text"><h4>杯子倒了，机械臂还应该从原来的位置抓吗？</h4><p class="study-copy">对比上方两个杯子。模型根据物体姿态和指令，同时预测夹爪的接触点和抓取方向。杯柄转向后，合适的抓取方向也随之改变。</p>
+              <div class="project-links"><a class="out" href="https://arxiv.org/abs/2607.17977"><i class="resource-icon arxiv" aria-hidden="true"></i>论文</a><a class="out" href="https://github.com/alibaba-damo-academy/RynnBrain"><i class="resource-icon github" aria-hidden="true"></i>代码</a><a class="out source" href="https://alibaba-damo-academy.github.io/RynnBrain/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>项目主页</a></div></div>
+          </div>
+        </article></div>
+    <article id="neso" aria-labelledby="neso-name">
+      <header class="module-head"><h3 id="neso-name">Neso</h3><span>Robot Use Agent</span><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:UxriW0iASnsC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>1</b> 引用</a><a href="https://github.com/molinx-ai/Neso/stargazers" title="molinx-ai/Neso · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>156</b> GitHub Stars</a></div></header>
+      <video id="film" width="800" controls playsinline preload="metadata" aria-label="Neso 真机演示">
+        <source src="media/neso.webm" type="video/webm"/>
+        <source src="media/neso.mp4" type="video/mp4"/>
+        <a href="https://github.com/user-attachments/assets/1fe94c18-422e-4e0f-9e0d-1c49006917f1">观看演示</a>
+      </video>
+      <div class="feature-links neso-resources">
+        <a class="out" href="https://arxiv.org/abs/2612.02557"><i class="resource-icon arxiv" aria-hidden="true"></i>论文</a>
+        <a class="out" href="https://github.com/molinx-ai/Neso"><i class="resource-icon github" aria-hidden="true"></i>代码</a>
+        <a class="out" href="https://molinx.com/research/neso/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>项目主页</a>
+        <a class="out" href="https://huggingface.co/collections/molinx-ai/neso"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Hugging Face</a>
+        <a class="out" href="https://huggingface.co/datasets/molinx-ai/neso-distillation-18k"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Dataset</a>
+      </div>
+    </article>
+    <div class="works solo"><article id="infcl" class="project-card" aria-labelledby="infcl-name">
+          <header class="module-head"><h3 id="infcl-name">Inf-CL</h3><span>训练基础设施 · CVPR 2025 Highlight</span><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:r0BpntZqJG4C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>9</b> 引用</a><a href="https://github.com/DAMO-NLP-SG/Inf-CLIP/stargazers" title="DAMO-NLP-SG/Inf-CLIP · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>287</b> GitHub Stars</a></div></header>
+          <div class="study">
+            <figure>
+      <a class="preview" href="media/projects/infcl.png" aria-haspopup="dialog"
+         data-detail="左图改变批量大小，右图改变 GPU 数量。蓝线为 Inf-CL，虚线标出 A800 的显存上限。" aria-label="放大 · 显存开销 · 批量大小与 GPU 数量">
+        <img loading="lazy" src="media/projects/infcl.png" alt="显存开销 · 批量大小与 GPU 数量">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg></span>
+      </a>
+      <figcaption>显存开销 · 批量大小与 GPU 数量</figcaption>
+    </figure>
+            <div class="study-text"><h4>批量翻倍，显存开销也要变成四倍吗？</h4><p class="study-copy">左图中，批量越大，完整相似度矩阵占用的显存增长越快。蓝线是 Inf-CL，用分块计算让对比损失的显存需求近似线性增长。</p>
+              <div class="project-links"><a class="out" href="#paper-infcl"><i class="resource-icon arxiv" aria-hidden="true"></i>论文</a><a class="out" href="https://github.com/DAMO-NLP-SG/Inf-CLIP"><i class="resource-icon github" aria-hidden="true"></i>代码</a><a class="out source" href="https://github.com/DAMO-NLP-SG/Inf-CLIP#readme">素材来源</a></div></div>
+          </div>
+        </article></div><dialog id="gallery" aria-labelledby="gallery-title" aria-describedby="gallery-detail">
+      <header><h3 id="gallery-title"></h3><button type="button" aria-label="关闭">×</button></header>
+      <div class="viewer"></div>
+      <footer><p id="gallery-detail"></p><a class="out" target="_blank" rel="noopener">官方来源</a></footer>
+    </dialog></section>
+    <section id="publications" class="section-block"><div class="section-head"><h2>精选论文</h2><small class="metrics-date">Google Scholar · GitHub &nbsp; / &nbsp; 2026-12-14</small></div><div class="original-content"><div class="paper-box" id="paper-neso"><div class="badge">Neso</div>
+<div class="paper-box-text">
+    <p><a href="https://arxiv.org/abs/2612.02557"><i class="resource-icon arxiv" aria-hidden="true"></i>Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</a><br />Kehan Li, Kun Xiang, <strong>Zesen Cheng</strong>, Pengchong Qiao, Minghao Zhu, …, Deli Zhao, Mingxiu Chen</p>
+    <p class="paper-links"><a class="paper-resource" href="https://molinx.com/research/neso/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/molinx-ai/Neso"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/collections/molinx-ai/neso"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Hugging Face</a> <a class="paper-resource" href="https://huggingface.co/datasets/molinx-ai/neso-distillation-18k"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Dataset</a></p>
+    <div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:UxriW0iASnsC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>1</b> 引用</a><a href="https://github.com/molinx-ai/Neso/stargazers" title="molinx-ai/Neso · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>156</b> GitHub Stars</a></div>
+</div></div>
+<div class="paper-box" id="paper-rynn"><div class="badge">RynnBrain 1.1</div>
+<div class="paper-box-text">
+    <p><a href="https://arxiv.org/abs/2607.17977"><i class="resource-icon arxiv" aria-hidden="true"></i>RynnBrain 1.1: Towards More Capable and Generalizable Embodied Foundation Model</a><br />Kehan Li, Bohan Hou, Minghao Zhu, Tianyi Zhang, <strong>Zesen Cheng</strong>, Zhikai Wang, …, Mingxiu Chen, Deli Zhao</p>
+    <p class="paper-links"><a class="paper-resource" href="https://alibaba-damo-academy.github.io/RynnBrain/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/alibaba-damo-academy/RynnBrain"><i class="resource-icon github" aria-hidden="true"></i>Code</a></p>
+    <div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:M05iB0D1s5AC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>29</b> 引用</a><a href="https://github.com/alibaba-damo-academy/RynnBrain/stargazers" title="alibaba-damo-academy/RynnBrain · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>912</b> GitHub Stars</a></div>
+</div></div>
+<div class="paper-box" id="paper-qwen35"><div class="badge">Qwen3.5 Blog</div>
+<div class="paper-box-text">
+    <p><a href="https://qwen.ai/blog?id=qwen3.5"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Qwen3.5：迈向原生多模态智能体</a><br />Qwen Team</p>
+    <p class="paper-links"><a class="paper-resource" href="https://github.com/QwenLM/Qwen3.5"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="#qwen35">Visual Coding</a></p>
+    <div class="impact"><a href="https://github.com/QwenLM/Qwen3.8/stargazers" title="QwenLM/Qwen3.8 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>4,555</b> Qwen3.8 共享仓库</a></div>
+</div></div>
+<div class="paper-box" id="paper-qwen3-vl"><div class="badge">Qwen3-VL</div>
+<div class="paper-box-text">
+    <p><a href="https://arxiv.org/abs/2511.21631"><i class="resource-icon arxiv" aria-hidden="true"></i>Qwen3-VL Technical Report</a><br />Shuai Bai, Yuxuan Cai, Ruizhe Chen, Keqin Chen, Xionghui Chen, <strong>Zesen Cheng</strong>, …, Yuanzhi Zhu, Ke Zhu</p>
+    <p class="paper-links"><a class="paper-resource" href="https://qwen.ai/blog?id=qwen3-vl"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/QwenLM/Qwen3-VL"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="#qwen3-vl">Video QA</a></p>
+    <div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:ldfaerwXgEUC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>14,400</b> 引用</a><a href="https://github.com/QwenLM/Qwen3-VL/stargazers" title="QwenLM/Qwen3-VL · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>20,329</b> Qwen-VL 共享仓库</a></div>
+</div></div><div class="paper-box" id="paper-qwen"><div class="badge">Qwen2.5-VL</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2502.13923"><i class="resource-icon arxiv" aria-hidden="true"></i>Qwen2.5-VL Technical Report</a> <br />
+<strong>Core Contributors</strong>: Shuai Bai, Keqin Chen, Xuejing Liu, Jialin Wang, Wenbin Ge, Sibo Song, …, <strong>Zesen Cheng</strong>,
+Hang Zhang, Zhibo Yang, Haiyang Xu, Junyang Lin</p>
+
+    <p class="paper-links"><a href="https://qwenlm.github.io/blog/qwen2.5-vl/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/QwenLM/Qwen2.5-VL"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/spaces/Qwen/Qwen2.5-VL-72B-Instruct"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Demo</a>
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:IWHjjKOFINEC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>214</b> 引用</a><a href="https://github.com/QwenLM/Qwen3-VL/stargazers" title="QwenLM/Qwen3-VL · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>20,329</b> Qwen-VL 共享仓库</a></div></div>
+</div>
+
+<div class="paper-box" id="paper-videollama3"><div class="badge">VideoLLaMA3</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2501.13106"><i class="resource-icon arxiv" aria-hidden="true"></i>VideoLLaMA 3: Frontier Multimodal Foundation Models for Image and Video Understanding</a> <br />
+Boqiang Zhang* Kehan Li*, <strong>Zesen Cheng</strong>*, Zhiqiang Hu*, Yuqian Yuan*, Guanzheng Chen*, Sicong Leng*, Yuming Jiang*, Hang Zhang*, Xin Li*, Peng Jin, Wenqi Zhang, Fan Wang, Lidong Bing, Deli Zhao</p>
+
+    <p class="paper-links"><a class="paper-resource" href="https://github.com/DAMO-NLP-SG/VideoLLaMA3"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA3-Image"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Image demo</a> <a class="paper-resource" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA3"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Video demo</a> <a class="paper-resource" href="https://huggingface.co/papers/2501.13106"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Hugging Face</a>
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:ZeXyd9-uunAC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>796</b> 引用</a><a href="https://github.com/DAMO-NLP-SG/VideoLLaMA3/stargazers" title="DAMO-NLP-SG/VideoLLaMA3 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>1,194</b> GitHub Stars</a></div></div>
+</div>
+
+<div class="paper-box" id="paper-videollama2"><div class="badge">VideoLLaMA2</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/abs/2406.07476"><i class="resource-icon arxiv" aria-hidden="true"></i>VideoLLaMA 2: Advancing Spatial-Temporal Modeling and Audio Understanding in Video-LLMs</a> <br />
+<strong>Zesen Cheng</strong>*, <strong>Sicong Leng</strong>*, <strong>Hang Zhang</strong>*, <strong>Yifei Xin</strong>*, <strong>Xin Li</strong>*, Guanzheng Chen, Yongxin Zhu, Wenqi Zhang, Ziyang Luo, Deli Zhao, Lidong Bing</p>
+
+    <p class="paper-links"><a class="paper-resource" href="https://github.com/DAMO-NLP-SG/VideoLLaMA2"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA2-AV"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">AV demo</a> <a class="paper-resource" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA2"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Demo</a> <a class="paper-resource" href="https://huggingface.co/papers/2406.07476"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Hugging Face</a>
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:Wp0gIr-vW9MC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>1,198</b> 引用</a><a href="https://github.com/DAMO-NLP-SG/VideoLLaMA2/stargazers" title="DAMO-NLP-SG/VideoLLaMA2 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>1,311</b> GitHub Stars</a></div></div>
+</div>
+
+<div class="paper-box" id="paper-cmm"><div class="badge">CMM</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2410.12787"><i class="resource-icon arxiv" aria-hidden="true"></i>The Curse of Multi-Modalities: Evaluating Hallucinations of Large Multimodal Models across Language, Visual, and Audio</a> <br />
+Sicong Leng*, Yun Xing*, <strong>Zesen Cheng</strong>*, Yang Zhou, Hang Zhang, Xin Li, Deli Zhao, Shijian Lu, Chunyan Miao, Lidong Bing</p>
+
+    <p class="paper-links"><a href="https://cmm-damovl.site/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/DAMO-NLP-SG/CMM"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/datasets/DAMO-NLP-SG/CMM"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Dataset</a>
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:YOwf2qJgpHMC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>74</b> 引用</a><a href="https://github.com/DAMO-NLP-SG/CMM/stargazers" title="DAMO-NLP-SG/CMM · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>55</b> GitHub Stars</a></div></div>
+</div>
+
+<div class="paper-box" id="paper-infcl"><div class="badge">CVPR 2025 Highlight</div>
+<div class="paper-box-text">
+
+    <p><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Cheng_Breaking_the_Memory_Barrier_of_Contrastive_Loss_via_Tile-Based_Strategy_CVPR_2025_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>Breaking the Memory Barrier of Contrastive Loss via Tile-Based Strategy</a> <br />
+<strong>Zesen Cheng</strong>*, Hang Zhang*, Kehan Li*, Sicong Leng, Zhiqiang Hu, Fei Wu, Deli Zhao, Xin Li, Lidong Bing</p>
+
+    <p class="paper-links"><a class="paper-resource" href="https://github.com/DAMO-NLP-SG/Inf-CLIP"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/papers/2410.17243"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Hugging Face</a> <a href="https://pypi.org/project/inf-cl">PyPI</a>
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:r0BpntZqJG4C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>9</b> 引用</a><a href="https://github.com/DAMO-NLP-SG/Inf-CLIP/stargazers" title="DAMO-NLP-SG/Inf-CLIP · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>287</b> GitHub Stars</a></div></div>
+</div>
+
+<div class="paper-box" id="paper-videorefer"><div class="badge">CVPR 2025</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2501.00599"><i class="resource-icon arxiv" aria-hidden="true"></i>VideoRefer Suite: Advancing Spatial-Temporal Object Understanding with Video LLM</a> <br />
+Yuqian Yuan, Hang Zhang, Wentong Li, <strong>Zesen Cheng</strong>, et al.</p>
+
+    <p class="paper-links"><a href="https://damo-nlp-sg.github.io/VideoRefer/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/DAMO-NLP-SG/VideoRefer"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/datasets/DAMO-NLP-SG/VideoRefer-Bench"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Dataset</a> <a class="paper-resource" href="https://huggingface.co/datasets/DAMO-NLP-SG/VideoRefer-700K"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Dataset</a> <a class="paper-resource" href="https://huggingface.co/spaces/lixin4ever/VideoRefer-VideoLLaMA3"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Demo</a> </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:L8Ckcad2t8MC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>137</b> 引用</a><a href="https://github.com/alibaba-damo-academy/PixelRefer/stargazers" title="alibaba-damo-academy/PixelRefer · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>356</b> PixelRefer 共享仓库</a></div></div>
+</div>
+
+<details><summary><span>更多论文</span><span>收起论文</span></summary><h2 id="-图像视频分割">🧩 图像/视频分割</h2>
+
+<div class="paper-box"><div class="badge">ICCV 2025</div>
+<div class="paper-box-text">
+
+    <p><a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Cheng_Temporal-aware_Query_Routing_for_Real-time_Video_Instance_Segmentation_ICCV_2025_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>Temporal-aware Query Routing for Real-time Video Instance Segmentation</a> <br /> <strong>Zesen Cheng</strong>, Kehan Li, Yian Zhao, et al.
+
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:k_IJM867U9cC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>2</b> 引用</a></div></div>
+</div>
+
+<div class="paper-box"><div class="badge">AAAI 2025</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2401.09732"><i class="resource-icon arxiv" aria-hidden="true"></i>Aligning Instance Brownian Bridge with Texts for Open-vocabulary Video Instance Segmentation</a> <br /> <strong>Zesen Cheng</strong>, Kehan Li, Li Hao, Peng Jin, et al.</p>
+
+    <p class="paper-links"><a class="paper-resource" href="https://github.com/clownrat6/OpenVIS"><i class="resource-icon github" aria-hidden="true"></i>Code</a> </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:5nxA0vEk-isC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>12</b> 引用</a><a href="https://github.com/clownrat6/OpenVIS/stargazers" title="clownrat6/OpenVIS · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>26</b> GitHub Stars</a></div></div>
+</div>
+
+<div class="paper-box"><div class="badge">AAAI 2024</div>
+<div class="paper-box-text">
+
+    <p><a href="https://ojs.aaai.org/index.php/AAAI/article/view/27896/27815"><i class="resource-icon arxiv" aria-hidden="true"></i>Parallel Vertex Diffusion for Unified Visual Grounding</a> <br /> <strong>Zesen Cheng</strong>, Kehan Li, Peng Jin, et al.</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:zYLM7Y9cAGgC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>61</b> 引用</a></div></div>
+</div>
+
+<ul>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">CVPR 2024</code> <strong><font color="red">(Highlight)</font></strong> <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Zhao_GraCo_Granularity-Controllable_Interactive_Segmentation_CVPR_2024_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>GraCo: Granularity-Controllable Interactive Segmentation</a> <br /> Yian Zhao, Kehan Li, <strong>Zesen Cheng</strong>, Pengchong Qiao, Xiawu Zheng, et al. | <a class="paper-resource" href="https://github.com/Zhao-Yian/GraCo"><i class="resource-icon github" aria-hidden="true"></i>Code</a> </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:8k81kl-MbHgC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>30</b> 引用</a><a href="https://github.com/Zhao-Yian/GraCo/stargazers" title="Zhao-Yian/GraCo · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>62</b> GitHub Stars</a></div></li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">Neurocomputing 2024</code> <a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231224014036"><i class="resource-icon arxiv" aria-hidden="true"></i>Hierarchical collaboration for referring image segmentation</a> <br /> Wei Zhang, <strong>Zesen Cheng</strong>, et al.</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:kNdYIx-mwKoC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>3</b> 引用</a></div></li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">ICCV 2023</code> <a href="http://openaccess.thecvf.com/content/ICCV2023/papers/Li_Multi-granularity_Interaction_Simulation_for_Unsupervised_Interactive_Segmentation_ICCV_2023_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>Multi-granularity Interaction Simulation for Unsupervised Interactive Segmentation</a> <br />
+Kehan Li, Yian Zhao, Zhennan Wang, <strong>Zesen Cheng</strong>, Peng Jin, et al. </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:Tyk-4Ss8FVUC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>16</b> 引用</a></div></li>
+</ul>
+
+<div class="paper-box"><div class="badge">IJCAI 2023</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2306.10750"><i class="resource-icon arxiv" aria-hidden="true"></i>WiCo: Win-win Cooperation of Bottom-up and Top-down Referring Image Segmentation</a> <br /> <strong>Zesen Cheng</strong>, Peng Jin, Hao Li, Kehan Li, et al.</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:LkGwnXOMwfcC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>7</b> 引用</a></div></div>
+</div>
+
+<div class="paper-box"><div class="badge">CVPR 2023</div>
+<div class="paper-box-text">
+
+    <p><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Cheng_Out-of-Candidate_Rectification_for_Weakly_Supervised_Semantic_Segmentation_CVPR_2023_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>Out-of-Candidate Rectification for Weakly-supervised Semantic Segmentation</a> <br />
+<strong>Zesen Cheng</strong>, Pengchong Qiao, Kehan Li, Siheng Li, et al.</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:W7OEmFMy1HYC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>117</b> 引用</a></div></div>
+</div>
+
+<ul>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">CVPR 2023</code> <strong><font color="red">(Highlight)</font></strong> <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Li_ACSeg_Adaptive_Conceptualization_for_Unsupervised_Semantic_Segmentation_CVPR_2023_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>ACSeg: Adaptive Conceptualization for Unsupervised Semantic Segmentation</a> <br /> Kehan Li, Zhennan Wang, <strong>Zesen Cheng</strong>, Runyi Yu, et al. </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:eQOLeE2rZwMC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>78</b> 引用</a></div></li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">CVPR 2023</code> <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Wu_EDA_Explicit_Text-Decoupling_and_Dense_Alignment_for_3D_Visual_Grounding_CVPR_2023_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>EDA: Explicit Text-Decoupling and Dense Alignment for 3D Visual Grounding</a> <br /> Yanmin Wu, Xinhua Cheng, Renrui Zhang, <strong>Zesen Cheng</strong>, Jian Zhang. | <a class="paper-resource" href="https://github.com/yanmin-wu/EDA"><i class="resource-icon github" aria-hidden="true"></i>Code</a> </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:YsMSGLbcyi4C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>218</b> 引用</a><a href="https://github.com/yanmin-wu/EDA/stargazers" title="yanmin-wu/EDA · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>136</b> GitHub Stars</a></div></li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">Medical Physics 2021</code> <a href="https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.15285"><i class="resource-icon arxiv" aria-hidden="true"></i>Integrating multiple MRI sequences for pelvic organs segmentation via the attention mechanism</a> <br /> Sijuan Huang*, <strong>Zesen Cheng</strong>*, et al.
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:IjCSPb-OGe4C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>24</b> 引用</a></div></li>
+</ul>
+
+<h2 id="others">Others</h2>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">ECCV 2024</code> <a href="https://arxiv.org/pdf/2407.10528"><i class="resource-icon arxiv" aria-hidden="true"></i>Local Action-Guided Motion Diffusion Model for Text-to-Motion Generation</a> <br /> Peng Jin, Hao Li, <strong>Zesen Cheng</strong>, Kehan Li, Runyi Yu, et al.<div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:3fE2CSJIrl8C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>30</b> 引用</a></div></li>
+  <li><code class="language-plaintext highlighter-rouge">ECCV 2024</code> <a href="https://arxiv.org/pdf/2312.02428"><i class="resource-icon arxiv" aria-hidden="true"></i>FreestyleRet: Retrieving Images from Style-Diversified Queries</a> <br /> Hao Li, Curise Jia, Peng Jin, <strong>Zesen Cheng</strong>, Kehan Li, et al. | <a class="paper-resource" href="https://github.com/CuriseJia/FreeStyleRet"><i class="resource-icon github" aria-hidden="true"></i>Code</a><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:hqOjcs7Dif8C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>37</b> 引用</a><a href="https://github.com/CuriseJia/ECCV24-FreeStyleRet/stargazers" title="CuriseJia/ECCV24-FreeStyleRet · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>73</b> GitHub Stars</a></div></li>
+  <li><code class="language-plaintext highlighter-rouge">PRCV 2023</code> <strong><font color="red">(Oral)</font></strong> <a href="https://www.researchgate.net/profile/Zesen-Cheng/publication/376888270_Object-Aware_Transfer-Based_Black-Box_Adversarial_Attack_on_Object_Detector/links/67c5c746645ef274a49a1ea7/Object-Aware-Transfer-Based-Black-Box-Adversarial-Attack-on-Object-Detector.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>Object-Aware Transfer-Based Black-Box Adversarial Attack on Object Detector</a> <br /> Zhuo Leng, <strong>Zesen Cheng</strong>, et al.<div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:0EnyYjriUFMC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>6</b> 引用</a></div></li>
+  <li><code class="language-plaintext highlighter-rouge">ICCV 2023</code> <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Jin_DiffusionRet_Generative_Text-Video_Retrieval_with_Diffusion_Model_ICCV_2023_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>DiffusionRet: Generative Text-Video Retrieval with Diffusion Model</a> <br /> Peng Jin, Hao Li, <strong>Zesen Cheng</strong>, Kehan Li, et al. | <a class="paper-resource" href="https://github.com/jpthu17/DiffusionRet"><i class="resource-icon github" aria-hidden="true"></i>Code</a><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:Y0pCki6q_DkC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>166</b> 引用</a><a href="https://github.com/jpthu17/DiffusionRet/stargazers" title="jpthu17/DiffusionRet · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>144</b> GitHub Stars</a></div></li>
+  <li><code class="language-plaintext highlighter-rouge">IJCAI 2023</code> <a href="https://arxiv.org/pdf/2305.12218"><i class="resource-icon arxiv" aria-hidden="true"></i>Text-Video Retrieval with Disentangled Conceptualization and Set-to-Set Alignment</a> <br /> Peng Jin, Hao Li, <strong>Zesen Cheng</strong>, Jinfa Huang, et al.<div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:ufrVoPGSRksC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>93</b> 引用</a></div></li>
+  <li><code class="language-plaintext highlighter-rouge">IJCAI 2023</code> <a href="https://arxiv.org/pdf/2305.10049"><i class="resource-icon arxiv" aria-hidden="true"></i>TG-VQA: Ternary Game of Video Question Answering</a> <br /> Hao Li, Peng Jin, <strong>Zesen Cheng</strong>, et al.<div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:roLk4NBRz8UC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>25</b> 引用</a></div></li>
+</ul></details></div></section>
+    <section id="cv" class="section-block"><h2>教育与实习经历</h2><div class="cv-grid"><div class="original-content"><h1 id="-教育背景">📖 教育背景</h1>
+<ul>
+  <li><em>2021.09 - 至今</em>,      博士研究生，<a href="https://www.ece.pku.edu.cn/">信息工程学院，    北京大学</a>.</li>
+  <li><em>2017.09 - 2021.06</em>, 本科,            <a href="https://www2.scut.edu.cn/ee/">电子与信息学院，华南理工大学</a>.</li>
+</ul></div><div class="original-content"><h1 id="-实习经历">💻 实习经历</h1><ul class="internships">
+  <li><em>2026.04 – 2026.09</em><a href="https://damo.alibaba.com/">阿里巴巴，达摩院</a><span>杭州</span></li>
+  <li><em>2025.01 – 2025.12</em><a href="https://tongyi.aliyun.com/welcome">阿里巴巴，通义千问</a><span>杭州</span></li>
+  <li><em>2024.01 – 2024.12</em><a href="https://damo.alibaba.com/">阿里巴巴，达摩院</a><span>杭州</span></li>
+  <li><em>2021.03 – 2021.10</em><a href="https://openmmlab.com/">商汤科技，OpenMMLab</a><span>深圳</span></li>
+</ul></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><span>© 2026 Zesen Cheng · 北京大学</span><a href="#about">↑ 返回顶部</a></div></footer>
+</body></html>

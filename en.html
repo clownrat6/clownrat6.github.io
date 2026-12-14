@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Zesen Cheng · I work on video understanding (VideoLLaMA 2 / VideoLLaMA 3 / Qwen2.5-VL / Qwen3-VL), embodied understanding (RynnBrain 1.1), and coding and agent capabilities (Qwen3.5) in multimodal foundation models. My goal is to bring these capabilities together through reinforcement learning in large-scale simulation (Neso), so a single model can control any robot and perform any task in any environment." />
+  <title>Zesen Cheng</title>
+  <link rel="icon" href="zesen.png?v=2c54805ad9" type="image/png" sizes="32x32" />
+  <link rel="icon" href="zesen.svg?v=4c1cb277ee" type="image/svg+xml" sizes="any" />
+  <link rel="stylesheet" href="assets/css/academicons.css" />
+  <link rel="stylesheet" href="style.css?v=aec29b46d9" />
+  <script>try{if(localStorage.getItem('folio-orbit-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+  <script defer src="satin.js?v=a5fc0eff4e"></script>
+  <script defer src="trajectory.js?v=49e953b504"></script>
+  <script defer src="homepage.js?v=fc4b9b6617"></script>
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="site-name" href="#about"><svg viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="brand" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#f7faff"/><stop offset=".36" stop-color="#9caaca"/><stop offset=".55" stop-color="#ccf8ff"/><stop offset="1" stop-color="#a7a6cf"/></linearGradient></defs><g fill="url(#brand)"><path d="M6 7H41L15 33H4L25 12H1Z"/><path d="M22 33L40 15L35 32L30 37H2L5 34H21Z"/></g></svg>Zesen Cheng</a>
+    <nav aria-label="Main navigation"><a href="#about">about</a><a href="#research">research</a><a href="#projects">projects</a><a href="#publications">publications</a><a href="#cv">CV</a></nav>
+    <div class="header-actions"><a href="index.html" class="language-link"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4" ry="9.4"/><path d="M3 12H21"/></svg>中文</a><button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.2 2.2m11.6 11.6L20 20M4 20l2.2-2.2M17.8 6.2 20 4"/></svg></button></div>
+  </div></header>
+  <main id="about" class="main-content">
+    <section class="intro-section">
+      <div class="silk" aria-hidden="true"><canvas></canvas></div>
+      <div class="intro-main"><h1 class="wordmark">Zesen Cheng</h1>
+        <p class="affiliation">PhD student in Computer Science · Peking University</p>
+        <p class="intro-projects">I work on video understanding (<a href="#videollama2">VideoLLaMA 2</a> / <a href="#videollama3">VideoLLaMA 3</a> / <a href="#qwen25-vl">Qwen2.5-VL</a> / <a href="#qwen3-vl">Qwen3-VL</a>), embodied understanding (<a href="#rynn">RynnBrain 1.1</a>), and coding and agent capabilities (<a href="#qwen35">Qwen3.5</a>) in multimodal foundation models. My goal is to bring these capabilities together through reinforcement learning in large-scale simulation (<a href="#neso">Neso</a>), so a single model can control any robot and perform any task in any environment.</p>
+        <div class="intro-links"><a href="https://scholar.google.com/citations?hl=en&amp;user=Jkkp8JAAAAAJ&amp;view_op=list_works" title="Google Scholar · 2026-12-14" data-scholar="Jkkp8JAAAAAJ">
+          <i class="ai ai-google-scholar" aria-hidden="true"></i><b>19,398</b> Citations</a>
+        <a href="https://github.com/clownrat6" title="GitHub · 2026-12-14" data-repos="DAMO-NLP-SG/VideoLLaMA2 DAMO-NLP-SG/VideoLLaMA3 alibaba-damo-academy/RynnBrain molinx-ai/Neso">
+          <i class="github" aria-hidden="true"></i><b>3,573</b> Stars</a>
+        <a href="mailto:cyanlaser@stu.pku.edu.cn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email</a></div>
+      </div>
+      <div class="portrait"><div class="inlay"></div><img src="images/ice.png" alt="Profile avatar" /></div>
+    </section>
+    <section id="research" class="section-block">
+      <div class="section-head"><h2>Research trajectory</h2>
+        <div class="controls">
+          <button class="motion" data-play="Play animation" data-pause="Pause animation">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3L17 10L5 17Z"/><path d="M5 3H8.5V17H5ZM12 3H15.5V17H12Z"/></svg>
+          </button>
+          <button class="prev" aria-label="Previous stage">←</button><button class="next" aria-label="Next stage">→</button>
+        </div>
+      </div>
+      <p class="section-note">From video understanding to robot action. Select a project to explore its demos.</p>
+      <div class="rail" tabindex="0" role="region" aria-label="Research trajectory"><div class="track"><canvas class="route-silk" aria-hidden="true"></canvas><canvas class="route-path" aria-hidden="true"></canvas>
+        <ol><li class="step"><div class="stage-content" tabindex="0"><div class="sketch" aria-hidden="true"><canvas></canvas><span></span></div>
+          <span class="step-id">01 · Perceive</span><h3>Multimodal Foundation Models</h3>
+          <p>Integrate visual, spoken and textual inputs to develop general-purpose understanding in multimodal foundation models and explore their visual coding capabilities.</p><div class="work"><span class="work-label">Selected work</span><span class="work-group"><a href="#qwen25-vl">Qwen2.5-VL</a><a href="#qwen3-vl">Qwen3-VL</a><a href="#qwen35">Qwen3.5</a></span><span class="work-group"><a href="#videollama2">VideoLLaMA 2</a><a href="#videollama3">VideoLLaMA 3</a></span></div></div></li><li class="step"><div class="stage-content" tabindex="0"><div class="sketch" aria-hidden="true"><canvas></canvas><span></span></div>
+          <span class="step-id">02 · Understand</span><h3>Embodied Brain</h3>
+          <p>Build on general visual understanding to develop spatial perception, state recognition and affordance reasoning in embodied settings.</p><div class="work"><span class="work-label">Selected work</span><span class="work-group"><a href="#rynn">RynnBrain 1.1</a></span></div></div></li><li class="step"><div class="stage-content" tabindex="0"><div class="sketch" aria-hidden="true"><canvas></canvas><span></span></div>
+          <span class="step-id">03 · Act</span><h3>Robot Use Agent</h3>
+          <p>Use reinforcement learning in simulation to combine multimodal foundation models’ embodied understanding and coding agent capabilities for autonomous decision-making and robotic manipulation.</p><div class="work"><span class="work-label">Selected work</span><span class="work-group"><a href="#neso">Neso</a></span></div></div></li><li class="step"><div class="stage-content" tabindex="0"><div class="sketch" aria-hidden="true"><canvas></canvas><span></span></div>
+          <span class="step-id">04 · Scale</span><h3>Embodied Environment Scaling</h3>
+          <p>Build diverse simulation environments at scale and use large-scale reinforcement learning to study how embodied agents’ capabilities and generalization scale.</p><div class="work"><span class="work-label">Future direction</span></div></div></li></ol></div></div>
+      <div class="infra"><span>Training infrastructure</span><a href="#infcl">Inf-CL</a></div>
+    </section>
+    <section id="projects" class="section-block"><div class="section-head"><h2>Selected projects</h2><div class="index-links"><a href="#qwen">Qwen</a><a href="#videollama2">VideoLLaMA 2</a><a href="#videollama3">VideoLLaMA 3</a><a href="#rynn">RynnBrain</a><a href="#neso">Neso</a><a href="#infcl">Inf-CL</a></div></div><article id="qwen" aria-labelledby="qwen-name">
+      <header class="module-head"><h3 id="qwen-name">Qwen</h3><span>Multimodal foundation models</span></header>
+      <div class="q-tabs" aria-label="Select a model"><a href="#qwen25-vl" id="tab-qwen25-vl">Qwen2.5-VL<small>Video QA</small></a><a href="#qwen3-vl" id="tab-qwen3-vl">Qwen3-VL<small>Long video & spatial QA</small></a><a href="#qwen35" id="tab-qwen35">Qwen3.5<small>Visual Coding</small></a></div>
+      <section class="q-panel" id="qwen25-vl" aria-labelledby="tab-qwen25-vl">
+        <div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:IWHjjKOFINEC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>214</b> Citations</a><a href="https://github.com/QwenLM/Qwen3-VL/stargazers" title="QwenLM/Qwen3-VL · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>20,329</b> Qwen-VL shared repo</a></div>
+        <div class="q-pair">
+          <figure><video controls muted playsinline preload="none" poster="media/projects/qwen/box.jpg" src="media/projects/qwen/box.mp4" aria-label="Fruit container product video"></video>
+            <figcaption>Source video · Select a timestamp in the answer to replay that scene</figcaption></figure>
+          <div><h4>What shows that the lid stays on?</h4>
+            <div class="q-chat">
+          <p class="q-prompt">Summarize the product features in a table.</p>
+          <div class="q-reply"><strong>Qwen2.5-VL-7B-Instruct</strong><button type="button" data-seconds="3"><time>00:03</time>Snap tabs make the lid easy to close</button><button type="button" data-seconds="7"><time>00:07</time>The lid stays attached when shaken</button><button type="button" data-seconds="16"><time>00:16</time>Bricks demonstrate the box’s load capacity</button></div>
+        </div>
+            <small>Adapted from the cookbook. Timestamps are playback cues.</small>
+          </div>
+        </div>
+        <details class="q-extra"><summary>Another example · When is the steak seasoned?</summary>
+          <div><a class="preview" href="media/projects/qwen/steak.jpg" aria-haspopup="dialog" data-detail="64 sampled frames from the cookbook. The model reports 64–72 seconds."><img loading="lazy" src="media/projects/qwen/steak.jpg" alt="Steak preparation frames"></a>
+          <div class="q-chat">
+          <p class="q-prompt">When does the steak seasoning take place?</p>
+          <div class="q-reply"><strong>Qwen2.5-VL-7B-Instruct</strong><p>From 64 to 72 seconds.</p></div>
+        </div></div>
+        </details>
+        <div class="q-links"><a class="out source" href="https://github.com/QwenLM/Qwen3-VL/blob/d08310cb5126244b4585f8f711b3438896ec400d/cookbooks/video_understanding.ipynb" target="_blank" rel="noopener">Official example</a><a class="out" href="https://github.com/QwenLM/Qwen3-VL/tree/d08310cb5126244b4585f8f711b3438896ec400d" target="_blank" rel="noopener"><i class="resource-icon github" aria-hidden="true"></i>Code</a><a class="out" href="https://arxiv.org/abs/2502.13923" target="_blank" rel="noopener"><i class="resource-icon arxiv" aria-hidden="true"></i>Paper</a></div>
+      </section>
+      <section class="q-panel" id="qwen3-vl" aria-labelledby="tab-qwen3-vl">
+        <div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:ldfaerwXgEUC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>14,400</b> Citations</a><a href="https://github.com/QwenLM/Qwen3-VL/stargazers" title="QwenLM/Qwen3-VL · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>20,329</b> Qwen-VL shared repo</a></div>
+        <div class="q-pair q-long">
+          <figure>
+            <video controls muted playsinline preload="none" poster="media/projects/qwen/step515.jpg" src="media/projects/qwen/step515.mp4" aria-label="Cooking video excerpt"></video>
+            <div class="strip" role="group" aria-label="Choose a shot"><button type="button" data-shot="15" aria-label="Prepare ingredients and tools" aria-pressed="false"><img alt="" loading="lazy" src="media/projects/qwen/step15.jpg"><time>00:15</time></button><button type="button" data-shot="112" aria-label="Chop onions and cook the filling" aria-pressed="false"><img alt="" loading="lazy" src="media/projects/qwen/step112.jpg"><time>01:52</time></button><button type="button" data-shot="515" aria-label="Cut the dough and wrap the fillings" aria-pressed="true"><img alt="" loading="lazy" src="media/projects/qwen/step515.jpg"><time>08:35</time></button><button type="button" data-shot="1010" aria-label="Fry the pastries until golden" aria-pressed="false"><img alt="" loading="lazy" src="media/projects/qwen/step1010.jpg"><time>16:50</time></button><button type="button" data-shot="1185" aria-label="Plate and taste the pastries" aria-pressed="false"><img alt="" loading="lazy" src="media/projects/qwen/step1185.jpg"><time>19:45</time></button></div>
+            <figcaption><span class="excerpt"><span aria-live="polite" id="q-clip-time">08:35–08:41</span> · Excerpt</span>
+              <button type="button" class="q-toggle q-full" data-src="https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/Qwen3-VL/demo/video/demo_cooking.mp4" data-back="Back to excerpt" data-label="Full recipe video">Full video 20:28</button>
+              <span role="status" hidden>The full video is unavailable. Showing the excerpt.</span></figcaption>
+          </figure>
+          <div><h4>Which shots belong to the same step?</h4>
+            <div class="q-chat">
+          <p class="q-prompt">What are the main steps in this recipe? Give the start and end of each step.</p>
+          <div class="q-reply"><strong>Qwen3-VL</strong><button type="button" data-clip="15" aria-pressed="false"><time>00:13–00:35</time>Prepare ingredients and tools</button><button type="button" data-clip="112" aria-pressed="false"><time>00:36–06:03</time>Chop onions and cook the filling</button><button type="button" data-clip="515" aria-pressed="true"><time>06:04–14:54</time>Cut the dough and wrap the fillings</button><button type="button" data-clip="1010" aria-pressed="false"><time>14:55–19:21</time>Fry the pastries until golden</button><button type="button" data-clip="1185" aria-pressed="false"><time>19:22–20:27</time>Plate and taste the pastries</button></div>
+        </div>
+            <small>Select an interval or thumbnail to play a six-second excerpt.</small>
+          </div>
+        </div>
+        <div class="q-pair q-spatial">
+          <figure>
+            <a href="media/projects/qwen/track.jpg" class="preview" aria-haspopup="dialog" data-detail="Read left to right, then top to bottom, from 0 to 7 seconds. Red boxes come from the official example.">
+              <img loading="lazy" src="media/projects/qwen/track.jpg" alt="Bicycle grounding by frame">
+              <span aria-hidden="true">⤢</span>
+            </a>
+            <figcaption><button type="button" class="q-toggle" data-input="Original input frames from 0 to 7 seconds." aria-pressed="true" data-on="Show input" data-off="Show predictions">Show input</button> · Open the image for all eight frames</figcaption>
+          </figure>
+          <div><h4>Spatiotemporal QA · Where is the bicycle?</h4>
+            <div class="q-chat">
+          <p class="q-prompt">Locate the bicycle approaching the person in black. Return a timestamp and box for each frame.</p>
+          <div class="q-reply"><strong>Qwen3-VL</strong><p>No box at 0 s. The red boxes show the predicted position from 1 to 7 s.</p><div class="q-frames"><button type="button" aria-pressed="false" data-frame="0" data-box="[]">0s</button><button type="button" aria-pressed="false" data-frame="1" data-box="[595, 350, 684, 442]">1s</button><button type="button" aria-pressed="false" data-frame="2" data-box="[575, 371, 631, 533]">2s</button><button type="button" aria-pressed="false" data-frame="3" data-box="[605, 367, 681, 625]">3s</button><button type="button" aria-pressed="true" data-frame="4" data-box="[519, 225, 834, 738]">4s</button><button type="button" aria-pressed="false" data-frame="5" data-box="[452, 267, 816, 746]">5s</button><button type="button" aria-pressed="false" data-frame="6" data-box="[575, 417, 681, 625]">6s</button><button type="button" aria-pressed="false" data-frame="7" data-box="[500, 475, 605, 625]">7s</button></div></div>
+        </div>
+            <output class="q-box" aria-live="polite"></output>
+            <small>Official model output · Coordinates normalized to 0–1000</small>
+            <p class="frame-tip">Compare 4 s with 7 s. As the bicycle moves away, the predicted box shrinks.</p>
+          </div>
+        </div>
+
+        <div class="q-links">
+          <a class="out source" href="https://docs.qwenlm.ai/research/qwen3-vl/demos/video_spatialgrounding1.json" target="_blank" rel="noopener">Grounding output</a>
+          <a class="out" href="https://docs.qwenlm.ai/research/qwen3-vl/demos/video_densecap1.json" target="_blank" rel="noopener">Long video QA source</a>
+          <a class="out" href="https://github.com/QwenLM/Qwen3-VL" target="_blank" rel="noopener"><i class="resource-icon github" aria-hidden="true"></i>Code</a>
+          <a class="out" href="https://arxiv.org/abs/2511.21631" target="_blank" rel="noopener"><i class="resource-icon arxiv" aria-hidden="true"></i>Paper</a>
+        </div>
+      </section>
+      <section class="q-panel" id="qwen35" aria-labelledby="tab-qwen35">
+        <div class="impact"><a href="https://github.com/QwenLM/Qwen3.8/stargazers" title="QwenLM/Qwen3.8 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>4,555</b> Qwen3.8 shared repo</a></div>
+        <h4>From ice cream video to HTML recipe</h4>
+        <p class="q-request">Prompt · Build an HTML page that presents the recipe from this video, with animation and a polished design.</p>
+        <div class="q-pair">
+          <figure><video controls muted playsinline preload="none" poster="media/projects/qwen/recipe.jpg" src="media/projects/qwen/recipe.mp4" aria-label="Input video"></video><figcaption>Input · Recipe video &nbsp; 01:58</figcaption></figure>
+          <figure><video controls muted playsinline preload="none" poster="media/projects/qwen/page.jpg" src="media/projects/qwen/page.mp4" aria-label="Recording of the generated page"></video><figcaption>Output · Recording of the HTML page &nbsp; 00:06</figcaption></figure>
+        </div>
+        <div class="q-links"><a class="out source" href="https://qwen.ai/blog?id=qwen3.5#visual-coding">Official demo</a><a class="out" href="https://github.com/QwenLM/Qwen3.5" target="_blank" rel="noopener"><i class="resource-icon github" aria-hidden="true"></i>Code</a></div>
+      </section>
+    </article>
+    <div class="works solo"><article id="videollama2" class="project-card" aria-labelledby="videollama2-name">
+          <header class="module-head"><h3 id="videollama2-name">VideoLLaMA 2</h3><span>Audiovisual understanding</span><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:Wp0gIr-vW9MC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>1,198</b> Citations</a><a href="https://github.com/DAMO-NLP-SG/VideoLLaMA2/stargazers" title="DAMO-NLP-SG/VideoLLaMA2 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>1,311</b> GitHub Stars</a></div></header>
+          <div class="study">
+            <figure>
+          <video controls muted playsinline preload="none" aria-label="Silent clip · The caption unfolds as the scene changes"
+                 poster="media/projects/videollama2.jpg" src="media/projects/videollama2.mp4"></video>
+          <figcaption>Silent clip · The caption unfolds as the scene changes</figcaption>
+        </figure>
+            <div class="video-dialogue"><div class="q-chat">
+      <div class="q-prompt">Describe this video in detail.</div>
+      <div class="q-reply">
+        <strong>VideoLLaMA 2 <small>Official demo · <button type="button" class="caption-switch" aria-controls="ship-caption" data-alt="English original">Chinese translation</button></small></strong>
+        <p><span id="ship-caption"><span lang="en">The video captures a dynamic and whimsical scene of miniature pirate ships navigating through turbulent, frothy waves of coffee. The ships, intricately designed with sails billowing and flags flying, appear to be on an adventurous journey across the foamy sea.<br>The ships are detailed with rigging and masts, adding to the authenticity of the scene. The entire spectacle is a playful and imaginative depiction of maritime adventure, all within the confines of a cup of coffee.</span><span lang="zh" hidden>视频里是一幅生动又奇妙的景象。几艘微型海盗船在咖啡掀起的浪涛中穿行，四周泡沫翻涌。这些船做工精巧，船帆鼓起，旗帜飘扬，仿佛正穿越这片满是泡沫的海洋，踏上一场冒险之旅。<br>船上的索具和桅杆也刻画得十分细致，让这一幕显得格外真实。这场海上冒险充满童趣和想象力，而这一切，竟都发生在一杯咖啡里。</span></span></p>
+      </div>
+    </div>
+              <div class="project-links"><a class="out" href="#paper-videollama2"><i class="resource-icon arxiv" aria-hidden="true"></i>Paper</a><a class="out" href="https://github.com/DAMO-NLP-SG/VideoLLaMA2"><i class="resource-icon github" aria-hidden="true"></i>Code</a><a class="out" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA2"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Demo</a><a class="out source" href="https://github.com/DAMO-NLP-SG/VideoLLaMA2#readme">Source</a></div></div>
+          </div>
+        </article></div>
+    <div class="works solo"><article id="videollama3" class="project-card" aria-labelledby="videollama3-name" data-offset="24" data-start="25.6" data-end="34.6">
+      <header class="module-head"><h3 id="videollama3-name">VideoLLaMA 3</h3><span>Temporal grounding</span><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:ZeXyd9-uunAC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>796</b> Citations</a><a href="https://github.com/DAMO-NLP-SG/VideoLLaMA3/stargazers" title="DAMO-NLP-SG/VideoLLaMA3 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>1,194</b> GitHub Stars</a></div></header>
+      <div class="study">
+        <figure>
+          <div class="pour-player">
+            <video controls muted playsinline preload="none" aria-label="Pouring cola · seconds 24 to 36"
+                   src="media/projects/videollama3.mp4"></video>
+            <span>Source <time>00:24.0</time></span>
+            <span class="in-range" hidden>Within prediction</span>
+          </div>
+          <div class="pour-timeline">
+            <div class="pour-strip">
+              <img loading="lazy" draggable="false" src="media/projects/cola-strip.jpg" alt="">
+              <i aria-hidden="true"></i>
+              <input hidden type="range" min="24" max="36" value="24" step="0.1" aria-label="Start in seconds">
+              <input hidden type="range" min="24" max="36" value="36" step="0.1" aria-label="End in seconds">
+            </div>
+            <div class="pour-band"></div>
+            <div class="pour-scale"><span>24s</span><button type="button" data-jump="25.6">25.6s</button><button type="button" data-jump="34.6">34.6s</button><span>36s</span></div>
+          </div>
+          <figcaption>The highlight marks the predicted pour. Select a timestamp to inspect the frame.</figcaption>
+          <div class="pour-result" hidden>
+            <div class="pour-line">
+              <span>Your range</span><time>24.0 – 36.0 s</time>
+              <button type="button" data-replay="user">Replay</button>
+            </div>
+            <div class="pour-note" role="status">
+              <span>Drag the blue handles</span>
+              <span hidden>Overlap <b></b></span>
+              <button type="button" class="reset">Reset</button>
+            </div>
+          </div>
+        </figure>
+        <div class="video-dialogue">
+          <div class="q-chat">
+      <div class="q-prompt">When does the man pour cola into the cup? Give the start and end times.</div>
+      <div class="q-reply">
+        <strong>VideoLLaMA 3 <small>Published answer</small></strong>
+        <p>The man poured the cola into the cup from <button type="button" class="stamp" data-jump="25.6" aria-label="Jump to predicted start 25.6 s">25.6 s</button> to <button type="button" class="stamp" data-jump="34.6" aria-label="Jump to predicted end 34.6 s">34.6 s</button>.</p>
+      </div>
+    </div>
+          <div class="pour-actions">
+            <button type="button" data-replay="model"><i aria-hidden="true"></i>Play prediction</button>
+            <button type="button" class="compare" aria-expanded="false" data-close="Close comparison">Compare yours</button>
+          </div>
+          <div class="project-links"><a class="out" href="#paper-videollama3"><i class="resource-icon arxiv" aria-hidden="true"></i>Paper</a><a class="out" href="https://github.com/DAMO-NLP-SG/VideoLLaMA3"><i class="resource-icon github" aria-hidden="true"></i>Code</a><a class="out" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA3"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Demo</a><a class="out source" href="https://github.com/DAMO-NLP-SG/VideoLLaMA3/blob/main/inference/notebooks/04_video_understanding.ipynb">Source</a></div>
+        </div>
+      </div>
+    </article></div>
+    <div class="works solo"><article id="rynn" class="project-card" aria-labelledby="rynn-name">
+          <header class="module-head"><h3 id="rynn-name">RynnBrain 1.1</h3><span>Embodied perception and VLA</span><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:M05iB0D1s5AC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>29</b> Citations</a><a href="https://github.com/alibaba-damo-academy/RynnBrain/stargazers" title="alibaba-damo-academy/RynnBrain · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>912</b> GitHub Stars</a></div></header>
+          <div class="study">
+            <figure>
+          <video controls muted playsinline preload="none" loop aria-label="Blue markers · Contact points and grasp orientations"
+                 poster="media/projects/rynn.jpg" src="media/projects/rynn.mp4"></video>
+          <figcaption>Blue markers · Contact points and grasp orientations</figcaption>
+        </figure>
+            <div class="study-text"><h4>Where should the robot grasp a tipped mug?</h4><p class="study-copy">Compare the two mugs in the top row. The model uses the pose and instruction to predict both a contact point and an orientation. As the handle turns, so does the grasp.</p>
+              <div class="project-links"><a class="out" href="https://arxiv.org/abs/2607.17977"><i class="resource-icon arxiv" aria-hidden="true"></i>Paper</a><a class="out" href="https://github.com/alibaba-damo-academy/RynnBrain"><i class="resource-icon github" aria-hidden="true"></i>Code</a><a class="out source" href="https://alibaba-damo-academy.github.io/RynnBrain/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a></div></div>
+          </div>
+        </article></div>
+    <article id="neso" aria-labelledby="neso-name">
+      <header class="module-head"><h3 id="neso-name">Neso</h3><span>Robot Use Agent</span><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:UxriW0iASnsC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>1</b> Citation</a><a href="https://github.com/molinx-ai/Neso/stargazers" title="molinx-ai/Neso · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>156</b> GitHub Stars</a></div></header>
+      <video id="film" width="800" controls playsinline preload="metadata" aria-label="Neso robot demo">
+        <source src="media/neso.webm" type="video/webm"/>
+        <source src="media/neso.mp4" type="video/mp4"/>
+        <a href="https://github.com/user-attachments/assets/1fe94c18-422e-4e0f-9e0d-1c49006917f1">Watch demo</a>
+      </video>
+      <div class="feature-links neso-resources">
+        <a class="out" href="https://arxiv.org/abs/2612.02557"><i class="resource-icon arxiv" aria-hidden="true"></i>Paper</a>
+        <a class="out" href="https://github.com/molinx-ai/Neso"><i class="resource-icon github" aria-hidden="true"></i>Code</a>
+        <a class="out" href="https://molinx.com/research/neso/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a>
+        <a class="out" href="https://huggingface.co/collections/molinx-ai/neso"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Hugging Face</a>
+        <a class="out" href="https://huggingface.co/datasets/molinx-ai/neso-distillation-18k"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Dataset</a>
+      </div>
+    </article>
+    <div class="works solo"><article id="infcl" class="project-card" aria-labelledby="infcl-name">
+          <header class="module-head"><h3 id="infcl-name">Inf-CL</h3><span>Training infrastructure · CVPR 2025 Highlight</span><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:r0BpntZqJG4C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>9</b> Citations</a><a href="https://github.com/DAMO-NLP-SG/Inf-CLIP/stargazers" title="DAMO-NLP-SG/Inf-CLIP · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>287</b> GitHub Stars</a></div></header>
+          <div class="study">
+            <figure>
+      <a class="preview" href="media/projects/infcl.png" aria-haspopup="dialog"
+         data-detail="The left chart varies batch size and the right chart varies GPU count. Blue marks Inf-CL and the dashed line marks the A800 memory limit." aria-label="Enlarge · GPU memory vs. batch size and GPU count">
+        <img loading="lazy" src="media/projects/infcl.png" alt="GPU memory vs. batch size and GPU count">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg></span>
+      </a>
+      <figcaption>GPU memory vs. batch size and GPU count</figcaption>
+    </figure>
+            <div class="study-text"><h4>Does doubling the batch require four times the memory?</h4><p class="study-copy">The left plot shows how quickly the full similarity matrix grows. The blue Inf-CL curve grows roughly linearly with batch size by computing the contrastive loss in tiles.</p>
+              <div class="project-links"><a class="out" href="#paper-infcl"><i class="resource-icon arxiv" aria-hidden="true"></i>Paper</a><a class="out" href="https://github.com/DAMO-NLP-SG/Inf-CLIP"><i class="resource-icon github" aria-hidden="true"></i>Code</a><a class="out source" href="https://github.com/DAMO-NLP-SG/Inf-CLIP#readme">Source</a></div></div>
+          </div>
+        </article></div><dialog id="gallery" aria-labelledby="gallery-title" aria-describedby="gallery-detail">
+      <header><h3 id="gallery-title"></h3><button type="button" aria-label="Close">×</button></header>
+      <div class="viewer"></div>
+      <footer><p id="gallery-detail"></p><a class="out" target="_blank" rel="noopener">Source</a></footer>
+    </dialog></section>
+    <section id="publications" class="section-block"><div class="section-head"><h2>Selected publications</h2><small class="metrics-date">Google Scholar · GitHub &nbsp; / &nbsp; 2026-12-14</small></div><div class="original-content"><div class="paper-box" id="paper-neso"><div class="badge">Neso</div>
+<div class="paper-box-text">
+    <p><a href="https://arxiv.org/abs/2612.02557"><i class="resource-icon arxiv" aria-hidden="true"></i>Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</a><br />Kehan Li, Kun Xiang, <strong>Zesen Cheng</strong>, Pengchong Qiao, Minghao Zhu, …, Deli Zhao, Mingxiu Chen</p>
+    <p class="paper-links"><a class="paper-resource" href="https://molinx.com/research/neso/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/molinx-ai/Neso"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/collections/molinx-ai/neso"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Hugging Face</a> <a class="paper-resource" href="https://huggingface.co/datasets/molinx-ai/neso-distillation-18k"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Dataset</a></p>
+    <div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:UxriW0iASnsC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>1</b> Citation</a><a href="https://github.com/molinx-ai/Neso/stargazers" title="molinx-ai/Neso · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>156</b> GitHub Stars</a></div>
+</div></div>
+<div class="paper-box" id="paper-rynn"><div class="badge">RynnBrain 1.1</div>
+<div class="paper-box-text">
+    <p><a href="https://arxiv.org/abs/2607.17977"><i class="resource-icon arxiv" aria-hidden="true"></i>RynnBrain 1.1: Towards More Capable and Generalizable Embodied Foundation Model</a><br />Kehan Li, Bohan Hou, Minghao Zhu, Tianyi Zhang, <strong>Zesen Cheng</strong>, Zhikai Wang, …, Mingxiu Chen, Deli Zhao</p>
+    <p class="paper-links"><a class="paper-resource" href="https://alibaba-damo-academy.github.io/RynnBrain/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/alibaba-damo-academy/RynnBrain"><i class="resource-icon github" aria-hidden="true"></i>Code</a></p>
+    <div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:M05iB0D1s5AC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>29</b> Citations</a><a href="https://github.com/alibaba-damo-academy/RynnBrain/stargazers" title="alibaba-damo-academy/RynnBrain · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>912</b> GitHub Stars</a></div>
+</div></div>
+<div class="paper-box" id="paper-qwen35"><div class="badge">Qwen3.5 Blog</div>
+<div class="paper-box-text">
+    <p><a href="https://qwen.ai/blog?id=qwen3.5"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Qwen3.5: Towards Native Multimodal Agents</a><br />Qwen Team</p>
+    <p class="paper-links"><a class="paper-resource" href="https://github.com/QwenLM/Qwen3.5"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="#qwen35">Visual Coding</a></p>
+    <div class="impact"><a href="https://github.com/QwenLM/Qwen3.8/stargazers" title="QwenLM/Qwen3.8 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>4,555</b> Qwen3.8 shared repo</a></div>
+</div></div>
+<div class="paper-box" id="paper-qwen3-vl"><div class="badge">Qwen3-VL</div>
+<div class="paper-box-text">
+    <p><a href="https://arxiv.org/abs/2511.21631"><i class="resource-icon arxiv" aria-hidden="true"></i>Qwen3-VL Technical Report</a><br />Shuai Bai, Yuxuan Cai, Ruizhe Chen, Keqin Chen, Xionghui Chen, <strong>Zesen Cheng</strong>, …, Yuanzhi Zhu, Ke Zhu</p>
+    <p class="paper-links"><a class="paper-resource" href="https://qwen.ai/blog?id=qwen3-vl"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/QwenLM/Qwen3-VL"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="#qwen3-vl">Video QA</a></p>
+    <div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:ldfaerwXgEUC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>14,400</b> Citations</a><a href="https://github.com/QwenLM/Qwen3-VL/stargazers" title="QwenLM/Qwen3-VL · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>20,329</b> Qwen-VL shared repo</a></div>
+</div></div><div class="paper-box" id="paper-qwen"><div class="badge">Qwen2.5-VL</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2502.13923"><i class="resource-icon arxiv" aria-hidden="true"></i>Qwen2.5-VL Technical Report</a> <br />
+<strong>Core Contributors</strong>: Shuai Bai, Keqin Chen, Xuejing Liu, Jialin Wang, Wenbin Ge, Sibo Song, …, <strong>Zesen Cheng</strong>,
+Hang Zhang, Zhibo Yang, Haiyang Xu, Junyang Lin</p>
+
+    <p class="paper-links"><a href="https://qwenlm.github.io/blog/qwen2.5-vl/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/QwenLM/Qwen2.5-VL"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/spaces/Qwen/Qwen2.5-VL-72B-Instruct"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Demo</a>
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:IWHjjKOFINEC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>214</b> Citations</a><a href="https://github.com/QwenLM/Qwen3-VL/stargazers" title="QwenLM/Qwen3-VL · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>20,329</b> Qwen-VL shared repo</a></div></div>
+</div>
+
+<div class="paper-box" id="paper-videollama3"><div class="badge">VideoLLaMA3</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2501.13106"><i class="resource-icon arxiv" aria-hidden="true"></i>VideoLLaMA 3: Frontier Multimodal Foundation Models for Image and Video Understanding</a> <br />
+Boqiang Zhang* Kehan Li*, <strong>Zesen Cheng</strong>*, Zhiqiang Hu*, Yuqian Yuan*, Guanzheng Chen*, Sicong Leng*, Yuming Jiang*, Hang Zhang*, Xin Li*, Peng Jin, Wenqi Zhang, Fan Wang, Lidong Bing, Deli Zhao</p>
+
+    <p class="paper-links"><a class="paper-resource" href="https://github.com/DAMO-NLP-SG/VideoLLaMA3"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA3-Image"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Image demo</a> <a class="paper-resource" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA3"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Video demo</a> <a class="paper-resource" href="https://huggingface.co/papers/2501.13106"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Hugging Face</a>
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:ZeXyd9-uunAC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>796</b> Citations</a><a href="https://github.com/DAMO-NLP-SG/VideoLLaMA3/stargazers" title="DAMO-NLP-SG/VideoLLaMA3 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>1,194</b> GitHub Stars</a></div></div>
+</div>
+
+<div class="paper-box" id="paper-videollama2"><div class="badge">VideoLLaMA2</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/abs/2406.07476"><i class="resource-icon arxiv" aria-hidden="true"></i>VideoLLaMA 2: Advancing Spatial-Temporal Modeling and Audio Understanding in Video-LLMs</a> <br />
+<strong>Zesen Cheng</strong>*, <strong>Sicong Leng</strong>*, <strong>Hang Zhang</strong>*, <strong>Yifei Xin</strong>*, <strong>Xin Li</strong>*, Guanzheng Chen, Yongxin Zhu, Wenqi Zhang, Ziyang Luo, Deli Zhao, Lidong Bing</p>
+
+    <p class="paper-links"><a class="paper-resource" href="https://github.com/DAMO-NLP-SG/VideoLLaMA2"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA2-AV"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">AV demo</a> <a class="paper-resource" href="https://huggingface.co/spaces/lixin4ever/VideoLLaMA2"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Demo</a> <a class="paper-resource" href="https://huggingface.co/papers/2406.07476"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Hugging Face</a>
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:Wp0gIr-vW9MC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>1,198</b> Citations</a><a href="https://github.com/DAMO-NLP-SG/VideoLLaMA2/stargazers" title="DAMO-NLP-SG/VideoLLaMA2 · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>1,311</b> GitHub Stars</a></div></div>
+</div>
+
+<div class="paper-box" id="paper-cmm"><div class="badge">CMM</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2410.12787"><i class="resource-icon arxiv" aria-hidden="true"></i>The Curse of Multi-Modalities: Evaluating Hallucinations of Large Multimodal Models across Language, Visual, and Audio</a> <br />
+Sicong Leng*, Yun Xing*, <strong>Zesen Cheng</strong>*, Yang Zhou, Hang Zhang, Xin Li, Deli Zhao, Shijian Lu, Chunyan Miao, Lidong Bing</p>
+
+    <p class="paper-links"><a href="https://cmm-damovl.site/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/DAMO-NLP-SG/CMM"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/datasets/DAMO-NLP-SG/CMM"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Dataset</a>
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:YOwf2qJgpHMC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>74</b> Citations</a><a href="https://github.com/DAMO-NLP-SG/CMM/stargazers" title="DAMO-NLP-SG/CMM · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>55</b> GitHub Stars</a></div></div>
+</div>
+
+<div class="paper-box" id="paper-infcl"><div class="badge">CVPR 2025 Highlight</div>
+<div class="paper-box-text">
+
+    <p><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Cheng_Breaking_the_Memory_Barrier_of_Contrastive_Loss_via_Tile-Based_Strategy_CVPR_2025_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>Breaking the Memory Barrier of Contrastive Loss via Tile-Based Strategy</a> <br />
+<strong>Zesen Cheng</strong>*, Hang Zhang*, Kehan Li*, Sicong Leng, Zhiqiang Hu, Fei Wu, Deli Zhao, Xin Li, Lidong Bing</p>
+
+    <p class="paper-links"><a class="paper-resource" href="https://github.com/DAMO-NLP-SG/Inf-CLIP"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/papers/2410.17243"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Hugging Face</a> <a href="https://pypi.org/project/inf-cl">PyPI</a>
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:r0BpntZqJG4C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>9</b> Citations</a><a href="https://github.com/DAMO-NLP-SG/Inf-CLIP/stargazers" title="DAMO-NLP-SG/Inf-CLIP · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>287</b> GitHub Stars</a></div></div>
+</div>
+
+<div class="paper-box" id="paper-videorefer"><div class="badge">CVPR 2025</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2501.00599"><i class="resource-icon arxiv" aria-hidden="true"></i>VideoRefer Suite: Advancing Spatial-Temporal Object Understanding with Video LLM</a> <br />
+Yuqian Yuan, Hang Zhang, Wentong Li, <strong>Zesen Cheng</strong>, et al.</p>
+
+    <p class="paper-links"><a href="https://damo-nlp-sg.github.io/VideoRefer/"><svg class="resource-icon globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>Project</a> <a class="paper-resource" href="https://github.com/DAMO-NLP-SG/VideoRefer"><i class="resource-icon github" aria-hidden="true"></i>Code</a> <a class="paper-resource" href="https://huggingface.co/datasets/DAMO-NLP-SG/VideoRefer-Bench"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Dataset</a> <a class="paper-resource" href="https://huggingface.co/datasets/DAMO-NLP-SG/VideoRefer-700K"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Dataset</a> <a class="paper-resource" href="https://huggingface.co/spaces/lixin4ever/VideoRefer-VideoLLaMA3"><img class="resource-icon hf" src="media/huggingface.svg" width="20" height="19" alt="">Demo</a> </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:L8Ckcad2t8MC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>137</b> Citations</a><a href="https://github.com/alibaba-damo-academy/PixelRefer/stargazers" title="alibaba-damo-academy/PixelRefer · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>356</b> PixelRefer shared repo</a></div></div>
+</div>
+
+<details><summary><span>More publications</span><span>Show fewer</span></summary><h2 id="-imagevideo-segmentation">🧩 Image/Video Segmentation</h2>
+
+<div class="paper-box"><div class="badge">ICCV 2025</div>
+<div class="paper-box-text">
+
+    <p><a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Cheng_Temporal-aware_Query_Routing_for_Real-time_Video_Instance_Segmentation_ICCV_2025_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>Temporal-aware Query Routing for Real-time Video Instance Segmentation</a> <br /> <strong>Zesen Cheng</strong>, Kehan Li, Yian Zhao, et al.
+
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:k_IJM867U9cC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>2</b> Citations</a></div></div>
+</div>
+
+<div class="paper-box"><div class="badge">AAAI 2025</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2401.09732"><i class="resource-icon arxiv" aria-hidden="true"></i>Aligning Instance Brownian Bridge with Texts for Open-vocabulary Video Instance Segmentation</a> <br /> <strong>Zesen Cheng</strong>, Kehan Li, Li Hao, Peng Jin, et al.</p>
+
+    <p class="paper-links"><a class="paper-resource" href="https://github.com/clownrat6/OpenVIS"><i class="resource-icon github" aria-hidden="true"></i>Code</a> </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:5nxA0vEk-isC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>12</b> Citations</a><a href="https://github.com/clownrat6/OpenVIS/stargazers" title="clownrat6/OpenVIS · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>26</b> GitHub Stars</a></div></div>
+</div>
+
+<div class="paper-box"><div class="badge">AAAI 2024</div>
+<div class="paper-box-text">
+
+    <p><a href="https://ojs.aaai.org/index.php/AAAI/article/view/27896/27815"><i class="resource-icon arxiv" aria-hidden="true"></i>Parallel Vertex Diffusion for Unified Visual Grounding</a> <br /> <strong>Zesen Cheng</strong>, Kehan Li, Peng Jin, et al.</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:zYLM7Y9cAGgC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>61</b> Citations</a></div></div>
+</div>
+
+<ul>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">CVPR 2024</code> <strong><font color="red">(Highlight)</font></strong> <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Zhao_GraCo_Granularity-Controllable_Interactive_Segmentation_CVPR_2024_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>GraCo: Granularity-Controllable Interactive Segmentation</a> <br /> Yian Zhao, Kehan Li, <strong>Zesen Cheng</strong>, Pengchong Qiao, Xiawu Zheng, et al. | <a class="paper-resource" href="https://github.com/Zhao-Yian/GraCo"><i class="resource-icon github" aria-hidden="true"></i>Code</a> </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:8k81kl-MbHgC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>30</b> Citations</a><a href="https://github.com/Zhao-Yian/GraCo/stargazers" title="Zhao-Yian/GraCo · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>62</b> GitHub Stars</a></div></li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">Neurocomputing 2024</code> <a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231224014036"><i class="resource-icon arxiv" aria-hidden="true"></i>Hierarchical collaboration for referring image segmentation</a> <br /> Wei Zhang, <strong>Zesen Cheng</strong>, et al.</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:kNdYIx-mwKoC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>3</b> Citations</a></div></li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">ICCV 2023</code> <a href="http://openaccess.thecvf.com/content/ICCV2023/papers/Li_Multi-granularity_Interaction_Simulation_for_Unsupervised_Interactive_Segmentation_ICCV_2023_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>Multi-granularity Interaction Simulation for Unsupervised Interactive Segmentation</a> <br />
+Kehan Li, Yian Zhao, Zhennan Wang, <strong>Zesen Cheng</strong>, Peng Jin, et al. </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:Tyk-4Ss8FVUC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>16</b> Citations</a></div></li>
+</ul>
+
+<div class="paper-box"><div class="badge">IJCAI 2023</div>
+<div class="paper-box-text">
+
+    <p><a href="https://arxiv.org/pdf/2306.10750"><i class="resource-icon arxiv" aria-hidden="true"></i>WiCo: Win-win Cooperation of Bottom-up and Top-down Referring Image Segmentation</a> <br /> <strong>Zesen Cheng</strong>, Peng Jin, Hao Li, Kehan Li, et al.</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:LkGwnXOMwfcC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>7</b> Citations</a></div></div>
+</div>
+
+<div class="paper-box"><div class="badge">CVPR 2023</div>
+<div class="paper-box-text">
+
+    <p><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Cheng_Out-of-Candidate_Rectification_for_Weakly_Supervised_Semantic_Segmentation_CVPR_2023_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>Out-of-Candidate Rectification for Weakly-supervised Semantic Segmentation</a> <br />
+<strong>Zesen Cheng</strong>, Pengchong Qiao, Kehan Li, Siheng Li, et al.</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:W7OEmFMy1HYC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>117</b> Citations</a></div></div>
+</div>
+
+<ul>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">CVPR 2023</code> <strong><font color="red">(Highlight)</font></strong> <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Li_ACSeg_Adaptive_Conceptualization_for_Unsupervised_Semantic_Segmentation_CVPR_2023_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>ACSeg: Adaptive Conceptualization for Unsupervised Semantic Segmentation</a> <br /> Kehan Li, Zhennan Wang, <strong>Zesen Cheng</strong>, Runyi Yu, et al. </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:eQOLeE2rZwMC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>78</b> Citations</a></div></li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">CVPR 2023</code> <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Wu_EDA_Explicit_Text-Decoupling_and_Dense_Alignment_for_3D_Visual_Grounding_CVPR_2023_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>EDA: Explicit Text-Decoupling and Dense Alignment for 3D Visual Grounding</a> <br /> Yanmin Wu, Xinhua Cheng, Renrui Zhang, <strong>Zesen Cheng</strong>, Jian Zhang. | <a class="paper-resource" href="https://github.com/yanmin-wu/EDA"><i class="resource-icon github" aria-hidden="true"></i>Code</a> </p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:YsMSGLbcyi4C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>218</b> Citations</a><a href="https://github.com/yanmin-wu/EDA/stargazers" title="yanmin-wu/EDA · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>136</b> GitHub Stars</a></div></li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">Medical Physics 2021</code> <a href="https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.15285"><i class="resource-icon arxiv" aria-hidden="true"></i>Integrating multiple MRI sequences for pelvic organs segmentation via the attention mechanism</a> <br /> Sijuan Huang*, <strong>Zesen Cheng</strong>*, et al.
+</p><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:IjCSPb-OGe4C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>24</b> Citations</a></div></li>
+</ul>
+
+<h2 id="others">Others</h2>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">ECCV 2024</code> <a href="https://arxiv.org/pdf/2407.10528"><i class="resource-icon arxiv" aria-hidden="true"></i>Local Action-Guided Motion Diffusion Model for Text-to-Motion Generation</a> <br /> Peng Jin, Hao Li, <strong>Zesen Cheng</strong>, Kehan Li, Runyi Yu, et al.<div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:3fE2CSJIrl8C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>30</b> Citations</a></div></li>
+  <li><code class="language-plaintext highlighter-rouge">ECCV 2024</code> <a href="https://arxiv.org/pdf/2312.02428"><i class="resource-icon arxiv" aria-hidden="true"></i>FreestyleRet: Retrieving Images from Style-Diversified Queries</a> <br /> Hao Li, Curise Jia, Peng Jin, <strong>Zesen Cheng</strong>, Kehan Li, et al. | <a class="paper-resource" href="https://github.com/CuriseJia/FreeStyleRet"><i class="resource-icon github" aria-hidden="true"></i>Code</a><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:hqOjcs7Dif8C" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>37</b> Citations</a><a href="https://github.com/CuriseJia/ECCV24-FreeStyleRet/stargazers" title="CuriseJia/ECCV24-FreeStyleRet · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>73</b> GitHub Stars</a></div></li>
+  <li><code class="language-plaintext highlighter-rouge">PRCV 2023</code> <strong><font color="red">(Oral)</font></strong> <a href="https://www.researchgate.net/profile/Zesen-Cheng/publication/376888270_Object-Aware_Transfer-Based_Black-Box_Adversarial_Attack_on_Object_Detector/links/67c5c746645ef274a49a1ea7/Object-Aware-Transfer-Based-Black-Box-Adversarial-Attack-on-Object-Detector.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>Object-Aware Transfer-Based Black-Box Adversarial Attack on Object Detector</a> <br /> Zhuo Leng, <strong>Zesen Cheng</strong>, et al.<div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:0EnyYjriUFMC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>6</b> Citations</a></div></li>
+  <li><code class="language-plaintext highlighter-rouge">ICCV 2023</code> <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Jin_DiffusionRet_Generative_Text-Video_Retrieval_with_Diffusion_Model_ICCV_2023_paper.pdf"><i class="resource-icon arxiv" aria-hidden="true"></i>DiffusionRet: Generative Text-Video Retrieval with Diffusion Model</a> <br /> Peng Jin, Hao Li, <strong>Zesen Cheng</strong>, Kehan Li, et al. | <a class="paper-resource" href="https://github.com/jpthu17/DiffusionRet"><i class="resource-icon github" aria-hidden="true"></i>Code</a><div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:Y0pCki6q_DkC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>166</b> Citations</a><a href="https://github.com/jpthu17/DiffusionRet/stargazers" title="jpthu17/DiffusionRet · GitHub Stars · 2026-12-14"><i class="star" aria-hidden="true">★</i><b>144</b> GitHub Stars</a></div></li>
+  <li><code class="language-plaintext highlighter-rouge">IJCAI 2023</code> <a href="https://arxiv.org/pdf/2305.12218"><i class="resource-icon arxiv" aria-hidden="true"></i>Text-Video Retrieval with Disentangled Conceptualization and Set-to-Set Alignment</a> <br /> Peng Jin, Hao Li, <strong>Zesen Cheng</strong>, Jinfa Huang, et al.<div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:ufrVoPGSRksC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>93</b> Citations</a></div></li>
+  <li><code class="language-plaintext highlighter-rouge">IJCAI 2023</code> <a href="https://arxiv.org/pdf/2305.10049"><i class="resource-icon arxiv" aria-hidden="true"></i>TG-VQA: Ternary Game of Video Question Answering</a> <br /> Hao Li, Peng Jin, <strong>Zesen Cheng</strong>, et al.<div class="impact"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=Jkkp8JAAAAAJ&amp;citation_for_view=Jkkp8JAAAAAJ:roLk4NBRz8UC" title="Google Scholar · 2026-12-14"><i class="ai ai-google-scholar" aria-hidden="true"></i><b>25</b> Citations</a></div></li>
+</ul></details></div></section>
+    <section id="cv" class="section-block"><h2>Education & internships</h2><div class="cv-grid"><div class="original-content"><h1 id="-educations">📖 Educations</h1>
+<ul>
+  <li><em>2021.09 - present</em>, Ph.D. Candidate, <a href="https://www.ece.pku.edu.cn/">School of Electronic and Computer Science, Peking University</a>.</li>
+  <li><em>2017.09 - 2021.06</em>, Undergraduate, <a href="https://www2.scut.edu.cn/ee/">School of Electronic and Information Engineering, South China University of Technology</a>.</li>
+</ul></div><div class="original-content"><h1 id="-internships">💻 Internships</h1><ul class="internships">
+  <li><em>2026.04 – 2026.09</em><a href="https://damo.alibaba.com/">Alibaba, DAMO Academy</a><span>Hangzhou</span></li>
+  <li><em>2025.01 – 2025.12</em><a href="https://tongyi.aliyun.com/welcome">Alibaba, Qwen Team</a><span>Hangzhou</span></li>
+  <li><em>2024.01 – 2024.12</em><a href="https://damo.alibaba.com/">Alibaba, DAMO Academy</a><span>Hangzhou</span></li>
+  <li><em>2021.03 – 2021.10</em><a href="https://openmmlab.com/">SenseTime, OpenMMLab</a><span>Shenzhen</span></li>
+</ul></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><span>© 2026 Zesen Cheng · Peking University</span><a href="#about">↑ back to top</a></div></footer>
+</body></html>

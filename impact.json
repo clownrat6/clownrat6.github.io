@@ -1,0 +1,145 @@
+{
+  "as_of": "2026-12-14",
+  "scholar": "Jkkp8JAAAAAJ",
+  "profile_citations": 19398,
+  "profile_as_of": "2026-12-14",
+  "stars_as_of": "2026-12-14",
+  "citations": {
+    "IWHjjKOFINEC": 214,
+    "ZeXyd9-uunAC": 796,
+    "Wp0gIr-vW9MC": 1198,
+    "YOwf2qJgpHMC": 74,
+    "r0BpntZqJG4C": 9,
+    "L8Ckcad2t8MC": 137,
+    "k_IJM867U9cC": 2,
+    "5nxA0vEk-isC": 12,
+    "zYLM7Y9cAGgC": 61,
+    "8k81kl-MbHgC": 30,
+    "kNdYIx-mwKoC": 3,
+    "Tyk-4Ss8FVUC": 16,
+    "LkGwnXOMwfcC": 7,
+    "W7OEmFMy1HYC": 117,
+    "eQOLeE2rZwMC": 78,
+    "YsMSGLbcyi4C": 218,
+    "IjCSPb-OGe4C": 24,
+    "3fE2CSJIrl8C": 30,
+    "hqOjcs7Dif8C": 37,
+    "0EnyYjriUFMC": 6,
+    "Y0pCki6q_DkC": 166,
+    "ufrVoPGSRksC": 93,
+    "roLk4NBRz8UC": 25,
+    "ldfaerwXgEUC": 14400,
+    "M05iB0D1s5AC": 29,
+    "UxriW0iASnsC": 1
+  },
+  "stars": {
+    "QwenLM/Qwen3-VL": 20329,
+    "DAMO-NLP-SG/VideoLLaMA3": 1194,
+    "DAMO-NLP-SG/VideoLLaMA2": 1311,
+    "DAMO-NLP-SG/CMM": 55,
+    "DAMO-NLP-SG/Inf-CLIP": 287,
+    "alibaba-damo-academy/PixelRefer": 356,
+    "clownrat6/OpenVIS": 26,
+    "Zhao-Yian/GraCo": 62,
+    "yanmin-wu/EDA": 136,
+    "CuriseJia/ECCV24-FreeStyleRet": 73,
+    "jpthu17/DiffusionRet": 144,
+    "alibaba-damo-academy/RynnBrain": 912,
+    "molinx-ai/Neso": 156,
+    "QwenLM/Qwen3.8": 4555
+  },
+  "papers": {
+    "Qwen2.5-VL Technical Report": {
+      "scholar": "IWHjjKOFINEC",
+      "repo": "QwenLM/Qwen3-VL"
+    },
+    "VideoLLaMA 3: Frontier Multimodal Foundation Models for Image and Video Understanding": {
+      "scholar": "ZeXyd9-uunAC",
+      "repo": "DAMO-NLP-SG/VideoLLaMA3"
+    },
+    "VideoLLaMA 2: Advancing Spatial-Temporal Modeling and Audio Understanding in Video-LLMs": {
+      "scholar": "Wp0gIr-vW9MC",
+      "repo": "DAMO-NLP-SG/VideoLLaMA2"
+    },
+    "The Curse of Multi-Modalities: Evaluating Hallucinations of Large Multimodal Models across Language, Visual, and Audio": {
+      "scholar": "YOwf2qJgpHMC",
+      "repo": "DAMO-NLP-SG/CMM"
+    },
+    "Breaking the Memory Barrier of Contrastive Loss via Tile-Based Strategy": {
+      "scholar": "r0BpntZqJG4C",
+      "repo": "DAMO-NLP-SG/Inf-CLIP"
+    },
+    "VideoRefer Suite: Advancing Spatial-Temporal Object Understanding with Video LLM": {
+      "scholar": "L8Ckcad2t8MC",
+      "repo": "alibaba-damo-academy/PixelRefer"
+    },
+    "Temporal-aware Query Routing for Real-time Video Instance Segmentation": {
+      "scholar": "k_IJM867U9cC"
+    },
+    "Aligning Instance Brownian Bridge with Texts for Open-vocabulary Video Instance Segmentation": {
+      "scholar": "5nxA0vEk-isC",
+      "repo": "clownrat6/OpenVIS"
+    },
+    "Parallel Vertex Diffusion for Unified Visual Grounding": {
+      "scholar": "zYLM7Y9cAGgC"
+    },
+    "GraCo: Granularity-Controllable Interactive Segmentation": {
+      "scholar": "8k81kl-MbHgC",
+      "repo": "Zhao-Yian/GraCo"
+    },
+    "Hierarchical collaboration for referring image segmentation": {
+      "scholar": "kNdYIx-mwKoC"
+    },
+    "Multi-granularity Interaction Simulation for Unsupervised Interactive Segmentation": {
+      "scholar": "Tyk-4Ss8FVUC"
+    },
+    "WiCo: Win-win Cooperation of Bottom-up and Top-down Referring Image Segmentation": {
+      "scholar": "LkGwnXOMwfcC"
+    },
+    "Out-of-Candidate Rectification for Weakly-supervised Semantic Segmentation": {
+      "scholar": "W7OEmFMy1HYC"
+    },
+    "ACSeg: Adaptive Conceptualization for Unsupervised Semantic Segmentation": {
+      "scholar": "eQOLeE2rZwMC"
+    },
+    "EDA: Explicit Text-Decoupling and Dense Alignment for 3D Visual Grounding": {
+      "scholar": "YsMSGLbcyi4C",
+      "repo": "yanmin-wu/EDA"
+    },
+    "Integrating multiple MRI sequences for pelvic organs segmentation via the attention mechanism": {
+      "scholar": "IjCSPb-OGe4C"
+    },
+    "Local Action-Guided Motion Diffusion Model for Text-to-Motion Generation": {
+      "scholar": "3fE2CSJIrl8C"
+    },
+    "FreestyleRet: Retrieving Images from Style-Diversified Queries": {
+      "scholar": "hqOjcs7Dif8C",
+      "repo": "CuriseJia/ECCV24-FreeStyleRet"
+    },
+    "Object-Aware Transfer-Based Black-Box Adversarial Attack on Object Detector": {
+      "scholar": "0EnyYjriUFMC"
+    },
+    "DiffusionRet: Generative Text-Video Retrieval with Diffusion Model": {
+      "scholar": "Y0pCki6q_DkC",
+      "repo": "jpthu17/DiffusionRet"
+    },
+    "Text-Video Retrieval with Disentangled Conceptualization and Set-to-Set Alignment": {
+      "scholar": "ufrVoPGSRksC"
+    },
+    "TG-VQA: Ternary Game of Video Question Answering": {
+      "scholar": "roLk4NBRz8UC"
+    },
+    "Qwen3-VL Technical Report": {
+      "scholar": "ldfaerwXgEUC",
+      "repo": "QwenLM/Qwen3-VL"
+    },
+    "RynnBrain 1.1: Towards More Capable and Generalizable Embodied Foundation Model": {
+      "scholar": "M05iB0D1s5AC",
+      "repo": "alibaba-damo-academy/RynnBrain"
+    },
+    "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning": {
+      "scholar": "UxriW0iASnsC",
+      "repo": "molinx-ai/Neso"
+    }
+  }
+}

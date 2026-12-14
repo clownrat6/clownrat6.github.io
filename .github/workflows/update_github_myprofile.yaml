@@ -1,8 +1,7 @@
 name: Update github myprofile
 
-on: 
+on:
   workflow_dispatch:  # 支持手动触发
-  page_build:
 jobs:
   build:
     runs-on: ubuntu-latest
