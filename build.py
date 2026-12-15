@@ -665,7 +665,14 @@ def render(lang: str) -> str:
     <section id="publications" class="section-block"><div class="section-head"><h2>{c['publications']}</h2><small class="metrics-date">Google Scholar · GitHub &nbsp; / &nbsp; {metrics_date}</small></div><div class="original-content">{publications}</div></section>
     <section id="cv" class="section-block"><h2>{c['background']}</h2><div class="cv-grid">{cv}</div></section>
   </main>
-  <footer class="site-footer"><div class="footer-inner"><span>© 2026 {c['footer']}</span><a href="#about">↑ {c['back']}</a></div></footer>
+  <footer class="site-footer"><div class="footer-inner">
+    <span>© 2026 {c['footer']}</span>
+    <div class="traffic" hidden title="{'全站访客估计数与页面浏览量' if zh else 'Estimated site visitors and page views'} · Vercount">
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a7 6 0 0 1 14 0v1M16 5a3.5 3.5 0 0 1 0 6.5M18 14a6 6 0 0 1 4 6"/></svg>{'访客' if zh else 'Visitors'} <b data-visitors></b></span>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>{'浏览' if zh else 'Views'} <b data-views></b></span>
+    </div>
+    <a href="#about">↑ {c['back']}</a>
+  </div></footer>
 </body></html>'''
 
 

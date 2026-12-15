@@ -50,6 +50,12 @@ class Website(unittest.TestCase):
                     self.assertTrue(path.resolve().is_relative_to(Path.cwd()) and path.is_file(), name)
                 self.assertEqual(text.count('id="film"'), 1)
                 self.assertNotIn('neso-dialogue', text)
+                footer = text.split('<footer class="site-footer">', 1)[1]
+                self.assertIn('class="traffic" hidden', footer)
+                self.assertEqual(footer.count('data-visitors'), 1)
+                self.assertEqual(footer.count('data-views'), 1)
+                self.assertIn('访客' if lang == 'zh' else 'Visitors', footer)
+                self.assertIn('浏览' if lang == 'zh' else 'Views', footer)
 
     def test_intro_totals(self):
         self.assertEqual(set(build.STAR_REPOS), {'DAMO-NLP-SG/VideoLLaMA2', 'DAMO-NLP-SG/VideoLLaMA3',

@@ -30,6 +30,12 @@ In the repository’s **Settings → Pages**, select **GitHub Actions** as the s
 
 The workflow caches the snapshot between builds. A missing or incomplete source preserves its prior values and date. If the cache expires, the committed snapshot is the fallback. Scheduled updates publish the generated pages without committing changes to main.
 
+## Visitor counter
+
+The footer shows [Vercount](https://www.vercount.one/) site visitors and page views for both languages. Only the production origin sends requests. A page load sends the origin, path and a first-visit flag, without query strings, fragments or referrer. The provider receives the browser's network address. A first-party, one-year cookie marks returning browsers. The count estimates visitors, since different devices, cookie resets and blocked requests affect it.
+
+Local previews, Global Privacy Control and Do Not Track skip counting. The footer hides the counters if the request fails. Changing sections within a page does not count another view.
+
 ## Project media provenance
 
 The Qwen panels replay public examples with condensed or translated prompts, outputs and editorial commentary. They do not call any inference service. Local video copies are muted H.264 transcodes. Posters are frames from the corresponding sources.

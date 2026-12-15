@@ -478,3 +478,44 @@ language.addEventListener('click',()=>{
   }
   language.href=other+hash;
 });
+
+// One page view per document, with a single visitor marker for both languages.
+async function countVisit() {
+  const counter = document.querySelector('.traffic');
+  if (!counter || location.origin !== 'https://clownrat6.github.io' ||
+      navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+  if (document.prerendering) {
+    document.addEventListener('prerenderingchange', countVisit, {once:true});
+    return;
+  }
+
+  const marker = 'vercount_uv_clownrat6_github_io=1';
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 5000);
+  try {
+    const isNewUv = !document.cookie.split('; ').includes(marker);
+    const url = location.origin + location.pathname;
+    const response = await fetch('https://events.vercount.one/api/v2/log', {
+      method:'POST', credentials:'omit', referrerPolicy:'no-referrer',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({url, isNewUv}), signal:controller.signal
+    });
+    if (!response.ok) return;
+    const result = await response.json();
+    if (result.status && result.status !== 'success') return;
+    const {site_uv, site_pv} = result.data ?? result;
+    const counts = [site_uv, site_pv].map(Number);
+    if (!counts.every(n => Number.isSafeInteger(n) && n > 0)) return;
+    if (isNewUv) document.cookie = marker + '; Max-Age=31536000; Path=/; Secure; SameSite=Lax';
+    const format = new Intl.NumberFormat(document.documentElement.lang);
+    counter.querySelector('[data-visitors]').textContent = format.format(counts[0]);
+    counter.querySelector('[data-views]').textContent = format.format(counts[1]);
+    counter.hidden = false;
+  } catch {
+    // Keep the footer usable if storage or the counter is blocked.
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+countVisit();
